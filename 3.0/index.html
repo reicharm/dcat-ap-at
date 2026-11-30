@@ -210,6 +210,7 @@
         .vocab-block { margin-top:.5em; font-size:.88em; }
         .vocab-block p { margin:.2em 0; }
 
+        .voc-ref { display:block; font-size:.85em; margin-top:.3em; color:#444; }
         /* ── namespace table ── */
         table.ns { border-collapse:collapse; width:100%; font-size:.9em; }
         table.ns th, table.ns td { border:1px solid #ddd; padding:.35em .6em; }
@@ -503,7 +504,7 @@
                     <td><code><a href="http://purl.org/dc/terms/publisher">dct:publisher</a></code></td>
                     <td><span class="badge-m">verpflichtend</span></td>
                     <td>1..1</td>
-                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)</td>
+                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/corporate-body">Corporate bodies</a></span></td>
                     <td>Eine Einrichtung (Organisation), die für die Bereitstellung des Datensatzes verantwortlich ist.</td>
                 </tr>
                 <tr>
@@ -511,7 +512,7 @@
                     <td><code><a href="http://www.w3.org/ns/dcat#theme">dcat:theme</a></code></td>
                     <td><span class="badge-m">verpflichtend</span></td>
                     <td>1..n</td>
-                    <td>URI-Referenz</td>
+                    <td>URI-Referenz<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/data-theme">Dataset Theme</a> · <a href="#ds-dcat-theme-values">Werte</a></span></td>
                     <td>Eine Kategorie des Datensatzes.</td>
                 </tr>
                 <tr>
@@ -519,7 +520,7 @@
                     <td><code><a href="http://data.europa.eu/r5r/hvdCategory">dcatap:hvdCategory</a></code></td>
                     <td><span class="badge-o">optional</span> <span class="new-label">NEU</span></td>
                     <td>0..n</td>
-                    <td>URI-Referenz</td>
+                    <td>URI-Referenz<span class="voc-ref">Vokabular: <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">HVD Categories</a> · <a href="#ds-dcatap-hvdCategory-values">Werte</a></span></td>
                     <td>Die HVD-Kategorie, zu der dieser Datensatz gehört.</td>
                 </tr>
                 <tr>
@@ -535,7 +536,7 @@
                     <td><code><a href="http://purl.org/dc/terms/accessRights">dct:accessRights</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/access-right">Access Rights</a> · <a href="#ds-dct-accessRights-values">Werte</a></span></td>
                     <td>Information, die angibt, ob der Datensatz öffentlich zugänglich ist, Zugangsbeschränkungen hat oder nicht öffentlich ist.</td>
                 </tr>
                 <tr>
@@ -575,7 +576,7 @@
                     <td><code><a href="http://purl.org/dc/terms/accrualPeriodicity">dct:accrualPeriodicity</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/frequency">Frequency</a></span></td>
                     <td>Die Frequenz, mit der der Datensatz aktualisiert wird.</td>
                 </tr>
                 <tr>
@@ -583,7 +584,7 @@
                     <td><code><a href="http://purl.org/dc/terms/spatial">dct:spatial</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/continent/">Continents</a>, <a href="http://publications.europa.eu/resource/authority/country">Countries</a>, <a href="http://publications.europa.eu/resource/authority/place/">Places</a>, <a href="http://sws.geonames.org/">Geonames</a></span></td>
                     <td>Eine geografische Region, die vom Datensatz abgedeckt wird.</td>
                 </tr>
                 <tr>
@@ -599,7 +600,7 @@
                     <td><code><a href="http://purl.org/dc/terms/language">dct:language</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/language">Languages</a></span></td>
                     <td>Eine Sprache des Datensatzes.</td>
                 </tr>
                 <tr>
@@ -631,7 +632,7 @@
                     <td><code><a href="http://purl.org/dc/terms/type">dct:type</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/dataset-type">Dataset-type</a>, <a href="../concept/resourcetype/">Ressourcentyp (AT)</a> · <a href="#ds-dct-type-values">Werte (AT)</a></span></td>
                     <td>Ein Typ des Datensatzes.</td>
                 </tr>
                 <tr>
@@ -711,7 +712,7 @@
                     <td><code><a href="http://www.w3.org/ns/prov#wasGeneratedBy">prov:wasGeneratedBy</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="../concept/erhebungsform/">Erhebungsform (AT)</a> · <a href="#ds-prov-wasGeneratedBy-values">Werte</a></span></td>
                     <td>Eine Aktivität, die den Datensatz erzeugt hat oder den fachlichen Kontext für dessen Erstellung liefert.</td>
                 </tr>
                 <tr>
@@ -778,7 +779,7 @@
             <p class="prop-at">In Österreich <strong>verpflichtend</strong> (Mindestkardinalität 1); DCAT-AP 3.0.1 definiert diese Eigenschaft als „empfohlen“ (0..n).</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://www.w3.org/ns/dcat#theme">dcat:theme</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>1..n</code></dd><dt>Typ / Bereich</dt><dd>URI-Referenz</dd><dt>DCAT-AP 3.0.1</dt><dd>empfohlen · <code>0..n</code></dd></dl>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://publications.europa.eu/resource/authority/data-theme">Dataset Theme Vocabulary</a></p><p>Mindestens ein Wert <strong>MUSS</strong> aus dem folgenden kontrollierten Vokabular stammen.</p><p>Als Werte für diese Eigenschaft sind die URIs der Konzepte des Vokabulars zu verwenden.</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="ds-dcat-theme-values" open>
                 <summary>Erlaubte Werte – EU Data Theme (13)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/AGRI"><code>AGRI</code></a></td><td>Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/ECON"><code>ECON</code></a></td><td>Wirtschaft und Finanzen</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/EDUC"><code>EDUC</code></a></td><td>Bildung, Kultur und Sport</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/ENER"><code>ENER</code></a></td><td>Energie</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/ENVI"><code>ENVI</code></a></td><td>Umwelt</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/GOVE"><code>GOVE</code></a></td><td>Regierung und öffentlicher Sektor</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/HEAL"><code>HEAL</code></a></td><td>Gesundheit</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/INTR"><code>INTR</code></a></td><td>Internationale Angelegenheiten</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/JUST"><code>JUST</code></a></td><td>Justiz, Rechtssystem und öffentliche Sicherheit</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/SOCI"><code>SOCI</code></a></td><td>Bevölkerung und Gesellschaft</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/REGI"><code>REGI</code></a></td><td>Regionen und Städte</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/TECH"><code>TECH</code></a></td><td>Wissenschaft und Technologie</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/TRAN"><code>TRAN</code></a></td><td>Verkehr</td></tr></tbody></table>
             </details>
@@ -790,7 +791,7 @@
             <p class="prop-at">Diese Eigenschaft ist erst in der Erweiterung HVD-DCAT-AP definiert; ohne HVD-Bezug ist sie optional.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://data.europa.eu/r5r/hvdCategory">dcatap:hvdCategory</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..n</code></dd><dt>Typ / Bereich</dt><dd>URI-Referenz</dd><dt>HVD-DCAT-AP</dt><dd><code>1..n</code> für hochwertige Datensätze</dd></dl>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">EU Vocabularies HVD Categories</a></p><p>Die Werte <strong>MÜSSEN</strong> aus dem folgenden Vokabular stammen (HVD-Kategorien).</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="ds-dcatap-hvdCategory-values" open>
                 <summary>Erlaubte Werte – HVD-Kategorien (6)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://data.europa.eu/bna/c_164e0bf5"><code>c_164e0bf5</code></a></td><td>Meteorologie</td></tr><tr><td><a href="http://data.europa.eu/bna/c_a9135398"><code>c_a9135398</code></a></td><td>Unternehmen und Eigentümerschaft von Unternehmen</td></tr><tr><td><a href="http://data.europa.eu/bna/c_ac64a52d"><code>c_ac64a52d</code></a></td><td>Georaum</td></tr><tr><td><a href="http://data.europa.eu/bna/c_b79e35eb"><code>c_b79e35eb</code></a></td><td>Mobilität</td></tr><tr><td><a href="http://data.europa.eu/bna/c_dd313021"><code>c_dd313021</code></a></td><td>Erdbeobachtung und Umwelt</td></tr><tr><td><a href="http://data.europa.eu/bna/c_e1da4e07"><code>c_e1da4e07</code></a></td><td>Statistik</td></tr></tbody></table>
             </details>
@@ -806,6 +807,11 @@
             <h5>Zugangsbeschränkung <code>dct:accessRights</code> <span class="badge-o">optional</span> </h5>
             <p class="prop-desc">Information, die angibt, ob der Datensatz öffentlich zugänglich ist, Zugangsbeschränkungen hat oder nicht öffentlich ist.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://purl.org/dc/terms/accessRights">dct:accessRights</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>optional · <code>0..1</code></dd></dl>
+            <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://publications.europa.eu/resource/authority/access-right">Access Rights Named Authority List</a></p><p>Die Werte <strong>SOLLTEN</strong> aus dem folgenden kontrollierten Vokabular stammen.</p><p>Es soll einer der folgenden Werte verwendet werden: PUBLIC, RESTRICTED, NON_PUBLIC.</p></div>
+            <details class="vocab-choices" id="ds-dct-accessRights-values" open>
+                <summary>Erlaubte Werte (3)</summary>
+                <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://publications.europa.eu/resource/authority/access-right/PUBLIC"><code>PUBLIC</code></a></td><td>Öffentlich</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/access-right/RESTRICTED"><code>RESTRICTED</code></a></td><td>Eingeschränkt</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"><code>NON_PUBLIC</code></a></td><td>Nicht öffentlich</td></tr></tbody></table>
+            </details>
             <details class="orig"><summary>Originaltext (DCAT-AP 3.0.1)</summary><p lang="en"><strong>Definition:</strong> Information that indicates whether the Dataset is publicly accessible, has access restrictions or is not public.</p></details>
             </section>
             <section class="prop-entry" id="ds-dcatap-applicableLegislation">
@@ -886,6 +892,11 @@
             <p class="prop-desc">Ein Typ des Datensatzes.</p>
             <p class="prop-usage"><strong>Verwendungshinweis:</strong> Ein empfohlenes kontrolliertes Vokabular data-type ist vorgesehen.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://purl.org/dc/terms/type">dct:type</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..n</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>optional · <code>0..n</code></dd></dl>
+            <div class="vocab-block"><p><strong>Österreichisches Vokabular:</strong> <a href="../concept/resourcetype/">Ressourcentyp (AT)</a></p><p>Ergänzend zu den EU-Werten kann das österreichische Vokabular „Ressourcentyp“ verwendet werden. Ein Datenprodukt ist ein <code>dcat:Dataset</code> mit <code>dct:type</code> <code>restype:Dataproduct</code>.</p></div>
+            <details class="vocab-choices" id="ds-dct-type-values" open>
+                <summary>Werte – Ressourcentyp (AT) (1)</summary>
+                <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="../concept/resourcetype/Dataproduct.html"><code>Dataproduct</code></a></td><td>Datenprodukt</td></tr></tbody></table>
+            </details>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://publications.europa.eu/resource/authority/dataset-type">Dataset-type authority table</a></p><p>Die Werte <strong>KÖNNEN</strong> aus dem folgenden kontrollierten Vokabular stammen.</p><p>Diese Begriffsliste enthält Datensatztypen. Sie dient vor allem der Kategorisierung von Datensätzen im EU-Datenportal.</p></div>
             <details class="orig"><summary>Originaltext (DCAT-AP 3.0.1)</summary><p lang="en"><strong>Definition:</strong> A type of the Dataset. <strong>Usage note:</strong> A recommended controlled vocabulary data-type is foreseen.</p></details>
             </section>
@@ -949,6 +960,11 @@
             <h5>Generiert durch <code>prov:wasGeneratedBy</code> <span class="badge-o">optional</span> </h5>
             <p class="prop-desc">Eine Aktivität, die den Datensatz erzeugt hat oder den fachlichen Kontext für dessen Erstellung liefert.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://www.w3.org/ns/prov#wasGeneratedBy">prov:wasGeneratedBy</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..n</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>optional · <code>0..n</code></dd></dl>
+            <div class="vocab-block"><p><strong>Österreichisches Vokabular:</strong> <a href="../concept/erhebungsform/">Erhebungsform (AT)</a></p><p>Die Erhebungsform wird als <code>dct:type</code> an der Aktivität (<code>prov:Activity</code>) angegeben, z. B. <code>prov:wasGeneratedBy [ a prov:Activity ; dct:type erh:vollerhebung ]</code>. Bei <code>erh:andere</code> kann die Erhebungsform in <code>dct:description</code> der Aktivität beschrieben werden.</p></div>
+            <details class="vocab-choices" id="ds-prov-wasGeneratedBy-values" open>
+                <summary>Werte – Erhebungsform (AT) (6)</summary>
+                <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="../concept/erhebungsform/vollerhebung.html"><code>vollerhebung</code></a></td><td>Vollerhebung ohne Abschneidegrenzen</td></tr><tr><td><a href="../concept/erhebungsform/vollerhebung-abschneidegrenze.html"><code>vollerhebung-abschneidegrenze</code></a></td><td>Vollerhebung mit Abschneidegrenze (Konzentrationserhebung)</td></tr><tr><td><a href="../concept/erhebungsform/stichprobe-zufall.html"><code>stichprobe-zufall</code></a></td><td>Stichprobenerhebung (Zufallsstichprobe)</td></tr><tr><td><a href="../concept/erhebungsform/stichprobe-manuell.html"><code>stichprobe-manuell</code></a></td><td>Manuelle Stichprobe</td></tr><tr><td><a href="../concept/erhebungsform/stichprobe-abschneidegrenze.html"><code>stichprobe-abschneidegrenze</code></a></td><td>Stichprobenerhebung mit Abschneidegrenze</td></tr><tr><td><a href="../concept/erhebungsform/andere.html"><code>andere</code></a></td><td>andere</td></tr></tbody></table>
+            </details>
             <details class="orig"><summary>Originaltext (DCAT-AP 3.0.1)</summary><p lang="en"><strong>Definition:</strong> An activity that generated, or provides the business context for, the creation of the dataset.</p></details>
             </section>
             <section class="prop-entry" id="ds-dcat-distribution">
@@ -1003,7 +1019,7 @@
                     <td><code><a href="http://purl.org/dc/terms/format">dct:format</a></code></td>
                     <td><span class="badge-m">verpflichtend</span></td>
                     <td>1..1</td>
-                    <td>URI-Referenz</td>
+                    <td>URI-Referenz<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/file-type">File Type</a></span></td>
                     <td>Das Dateiformat der Distribution.</td>
                 </tr>
                 <tr>
@@ -1011,7 +1027,7 @@
                     <td><code><a href="http://purl.org/dc/terms/license">dct:license</a></code></td>
                     <td><span class="badge-m">verpflichtend</span></td>
                     <td>1..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="#di-dct-license-values">Lizenzen (AT)</a></span></td>
                     <td>Eine Lizenz, unter der die Distribution bereitgestellt wird.</td>
                 </tr>
                 <tr>
@@ -1043,7 +1059,7 @@
                     <td><code><a href="http://purl.org/dc/terms/language">dct:language</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/language">Languages</a></span></td>
                     <td>Eine in der Distribution verwendete Sprache.</td>
                 </tr>
                 <tr>
@@ -1091,7 +1107,7 @@
                     <td><code><a href="http://www.w3.org/ns/dcat#mediaType">dcat:mediaType</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></span></td>
                     <td>Der Medientyp der Distribution, wie im offiziellen, von der IANA verwalteten Register der Medientypen definiert.</td>
                 </tr>
                 <tr>
@@ -1107,7 +1123,7 @@
                     <td><code><a href="http://data.europa.eu/r5r/availability">dcatap:availability</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/planned-availability">Distribution availability vocabulary</a> · <a href="#di-dcatap-availability-values">Werte</a></span></td>
                     <td>Eine Angabe, wie lange die Distribution des Datensatzes voraussichtlich verfügbar gehalten werden soll.</td>
                 </tr>
                 <tr>
@@ -1115,7 +1131,7 @@
                     <td><code><a href="http://www.w3.org/ns/adms#status">adms:status</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/distribution-status">Distribution Status</a> · <a href="#di-adms-status-values">Werte</a></span></td>
                     <td>Der Status der Distribution im Kontext des Reifegrad-Lebenszyklus.</td>
                 </tr>
                 <tr>
@@ -1139,7 +1155,7 @@
                     <td><code><a href="http://www.w3.org/ns/dcat#compressFormat">dcat:compressFormat</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></span></td>
                     <td>Das Format der Datei, in der die Daten in komprimierter Form enthalten sind, z. B. um die Größe der herunterladbaren Datei zu verringern.</td>
                 </tr>
                 <tr>
@@ -1147,7 +1163,7 @@
                     <td><code><a href="http://www.w3.org/ns/dcat#packageFormat">dcat:packageFormat</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://www.iana.org/assignments/media-types/media-types.xhtml">IANA Media Types</a></span></td>
                     <td>Das Format der Datei, in der eine oder mehrere Datendateien zusammengefasst sind, z. B. um das gemeinsame Herunterladen einer Menge zusammengehöriger Dateien zu ermöglichen.</td>
                 </tr>
             </tbody>
@@ -1179,7 +1195,7 @@
             <p class="prop-at">In Österreich <strong>verpflichtend</strong> (Mindestkardinalität 1); DCAT-AP 3.0.1 definiert diese Eigenschaft als „empfohlen“ (0..1).</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://purl.org/dc/terms/license">dct:license</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>1..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>empfohlen · <code>0..1</code></dd><dt>HVD-DCAT-AP</dt><dd><code>0..1</code> für hochwertige Datensätze</dd></dl>
             <div class="vocab-block"><p><strong>Hinweis:</strong> DCAT-AP 3.0.1 schreibt für <code>dct:license</code> kein kontrolliertes Vokabular vor (Wertebereich: Lizenzdokument, <code>dct:LicenseDocument</code>). Die folgenden Creative-Commons-Lizenzen sind die in Österreich üblichen Werte.</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="di-dct-license-values" open>
                 <summary>In Österreich übliche Lizenzen (7)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://creativecommons.org/licenses/by/4.0/"><code>by/4.0</code></a></td><td>CC BY 4.0 (Attribution)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc/4.0/"><code>by-nc/4.0</code></a></td><td>CC BY-NC 4.0 (Attribution, Non-Commercial)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><code>by-nc-nd/4.0</code></a></td><td>CC BY-NC-ND 4.0 (Attribution, Non-Commercial, No Derivative Works)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><code>by-nc-sa/4.0</code></a></td><td>CC BY-NC-SA 4.0 (Attribution, Non-Commercial, Share Alike)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nd/4.0/"><code>by-nd/4.0</code></a></td><td>CC BY-ND 4.0 (Attribution, No Derivative Works)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-sa/4.0/"><code>by-sa/4.0</code></a></td><td>CC BY-SA 4.0 (Attribution, Share Alike)</td></tr><tr><td><a href="http://creativecommons.org/publicdomain/zero/1.0/"><code>zero/1.0</code></a></td><td>CC0 1.0 (Public Domain Dedication, No Copyright)</td></tr></tbody></table>
             </details>
@@ -1263,7 +1279,7 @@
             <p class="prop-desc">Eine Angabe, wie lange die Distribution des Datensatzes voraussichtlich verfügbar gehalten werden soll.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://data.europa.eu/r5r/availability">dcatap:availability</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>empfohlen · <code>0..1</code></dd></dl>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://publications.europa.eu/resource/authority/planned-availability">Distribution availability vocabulary</a></p><p>Die Werte <strong>MÜSSEN</strong> aus dem folgenden kontrollierten Vokabular stammen (zusätzliche Vokabulare KÖNNEN verwendet werden).</p><p>Die Liste der Begriffe für die Verfügbarkeitsstufen einer Distribution eines Datensatzes in der DCAT-AP-Spezifikation.</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="di-dcatap-availability-values" open>
                 <summary>Erlaubte Werte (4)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://publications.europa.eu/resource/authority/planned-availability/TEMPORARY"><code>TEMPORARY</code></a></td><td>Vorübergehend</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/planned-availability/EXPERIMENTAL"><code>EXPERIMENTAL</code></a></td><td>Experimentell</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/planned-availability/AVAILABLE"><code>AVAILABLE</code></a></td><td>Verfügbar</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/planned-availability/STABLE"><code>STABLE</code></a></td><td>Stabil</td></tr></tbody></table>
             </details>
@@ -1275,7 +1291,7 @@
             <p class="prop-usage"><strong>Verwendungshinweis:</strong> Sie MUSS einen der Werte Completed, Deprecated, Under Development, Withdrawn annehmen.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://www.w3.org/ns/adms#status">adms:status</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>optional · <code>0..1</code></dd></dl>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://publications.europa.eu/resource/authority/distribution-status">EU Vocabularies Distribution Status</a></p><p>Die Werte <strong>MÜSSEN</strong> aus dem folgenden kontrollierten Vokabular stammen (zusätzliche Vokabulare KÖNNEN verwendet werden).</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="di-adms-status-values" open>
                 <summary>Erlaubte Werte (4)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://publications.europa.eu/resource/authority/distribution-status/COMPLETED"><code>COMPLETED</code></a></td><td>Abgeschlossen</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/distribution-status/DEPRECATED"><code>DEPRECATED</code></a></td><td>Veraltet</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/distribution-status/DEVELOP"><code>DEVELOP</code></a></td><td>In Entwicklung</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/distribution-status/WITHDRAWN"><code>WITHDRAWN</code></a></td><td>Zurückgezogen</td></tr></tbody></table>
             </details>
@@ -1361,7 +1377,7 @@
                     <td><code><a href="http://purl.org/dc/terms/publisher">dct:publisher</a></code></td>
                     <td><span class="badge-m">verpflichtend</span></td>
                     <td>1..1</td>
-                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)</td>
+                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/corporate-body">Corporate bodies</a></span></td>
                     <td>Eine Einheit (Organisation), die für die Bereitstellung des Katalogs verantwortlich ist.</td>
                 </tr>
                 <tr>
@@ -1369,7 +1385,7 @@
                     <td><code><a href="http://purl.org/dc/terms/language">dct:language</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/language">Languages</a></span></td>
                     <td>Eine Sprache, die in den textuellen Metadaten verwendet wird, die Titel, Beschreibungen usw. der Datensätze im Katalog beschreiben.</td>
                 </tr>
                 <tr>
@@ -1385,7 +1401,7 @@
                     <td><code><a href="http://purl.org/dc/terms/license">dct:license</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="#ca-dct-license-values">Lizenzen (AT)</a></span></td>
                     <td>Eine Lizenz, unter der der Katalog genutzt oder weiterverwendet werden kann.</td>
                 </tr>
                 <tr>
@@ -1401,7 +1417,7 @@
                     <td><code><a href="http://purl.org/dc/terms/spatial">dct:spatial</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/continent/">Continents</a>, <a href="http://publications.europa.eu/resource/authority/country">Countries</a>, <a href="http://publications.europa.eu/resource/authority/place/">Places</a>, <a href="http://sws.geonames.org/">Geonames</a></span></td>
                     <td>Ein geografisches Gebiet, das vom Katalog abgedeckt wird.</td>
                 </tr>
                 <tr>
@@ -1523,7 +1539,7 @@
             <p class="prop-desc">Eine Lizenz, unter der der Katalog genutzt oder weiterverwendet werden kann.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://purl.org/dc/terms/license">dct:license</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>empfohlen · <code>0..1</code></dd></dl>
             <div class="vocab-block"><p><strong>Hinweis:</strong> DCAT-AP 3.0.1 schreibt für <code>dct:license</code> kein kontrolliertes Vokabular vor (Wertebereich: Lizenzdokument, <code>dct:LicenseDocument</code>). Die folgenden Creative-Commons-Lizenzen sind die in Österreich üblichen Werte.</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="ca-dct-license-values" open>
                 <summary>In Österreich übliche Lizenzen (7)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://creativecommons.org/licenses/by/4.0/"><code>by/4.0</code></a></td><td>CC BY 4.0 (Attribution)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc/4.0/"><code>by-nc/4.0</code></a></td><td>CC BY-NC 4.0 (Attribution, Non-Commercial)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><code>by-nc-nd/4.0</code></a></td><td>CC BY-NC-ND 4.0 (Attribution, Non-Commercial, No Derivative Works)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><code>by-nc-sa/4.0</code></a></td><td>CC BY-NC-SA 4.0 (Attribution, Non-Commercial, Share Alike)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nd/4.0/"><code>by-nd/4.0</code></a></td><td>CC BY-ND 4.0 (Attribution, No Derivative Works)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-sa/4.0/"><code>by-sa/4.0</code></a></td><td>CC BY-SA 4.0 (Attribution, Share Alike)</td></tr><tr><td><a href="http://creativecommons.org/publicdomain/zero/1.0/"><code>zero/1.0</code></a></td><td>CC0 1.0 (Public Domain Dedication, No Copyright)</td></tr></tbody></table>
             </details>
@@ -1649,7 +1665,7 @@
                     <td><code><a href="http://data.europa.eu/r5r/hvdCategory">dcatap:hvdCategory</a></code></td>
                     <td><span class="badge-o">optional</span> <span class="new-label">NEU</span></td>
                     <td>0..n</td>
-                    <td>URI-Referenz</td>
+                    <td>URI-Referenz<span class="voc-ref">Vokabular: <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">HVD Categories</a> · <a href="#sv-dcatap-hvdCategory-values">Werte</a></span></td>
                     <td>Die HVD-Kategorie, zu der dieser Datendienst gehört.</td>
                 </tr>
                 <tr>
@@ -1657,7 +1673,7 @@
                     <td><code><a href="http://purl.org/dc/terms/accessRights">dct:accessRights</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/access-right">Access Rights</a> · <a href="#sv-dct-accessRights-values">Werte</a></span></td>
                     <td>Informationen zum Zugang oder zu Beschränkungen aufgrund von Datenschutz, Sicherheit oder anderen Richtlinien.</td>
                 </tr>
                 <tr>
@@ -1705,7 +1721,7 @@
                     <td><code><a href="http://purl.org/dc/terms/format">dct:format</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/file-type">File Type</a></span></td>
                     <td>Die Struktur, die bei der Abfrage der endpointURL zurückgegeben werden kann.</td>
                 </tr>
                 <tr>
@@ -1729,7 +1745,7 @@
                     <td><code><a href="http://purl.org/dc/terms/license">dct:license</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="#sv-dct-license-values">Lizenzen (AT)</a></span></td>
                     <td>Eine Lizenz, unter der der Datendienst bereitgestellt wird.</td>
                 </tr>
                 <tr>
@@ -1737,7 +1753,7 @@
                     <td><code><a href="http://purl.org/dc/terms/publisher">dct:publisher</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..1</td>
-                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)</td>
+                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/corporate-body">Corporate bodies</a></span></td>
                     <td>Eine Einrichtung (Organisation), die für die Bereitstellung des Datendienstes verantwortlich ist.</td>
                 </tr>
                 <tr>
@@ -1753,7 +1769,7 @@
                     <td><code><a href="http://www.w3.org/ns/dcat#theme">dcat:theme</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..n</td>
-                    <td>URI-Referenz</td>
+                    <td>URI-Referenz<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/data-theme">Dataset Theme</a> · <a href="#sv-dcat-theme-values">Werte</a></span></td>
                     <td>Eine Kategorie des Datendienstes.</td>
                 </tr>
             </tbody>
@@ -1782,7 +1798,7 @@
             <p class="prop-at">Diese Eigenschaft ist erst in der Erweiterung HVD-DCAT-AP definiert; ohne HVD-Bezug ist sie optional.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://data.europa.eu/r5r/hvdCategory">dcatap:hvdCategory</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..n</code></dd><dt>Typ / Bereich</dt><dd>URI-Referenz</dd><dt>HVD-DCAT-AP</dt><dd><code>1..n</code> für hochwertige Datensätze</dd></dl>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="https://op.europa.eu/en/web/eu-vocabularies/dataset/-/resource?uri=http://publications.europa.eu/resource/dataset/high-value-dataset-category">EU Vocabularies HVD Categories</a></p><p>Die Werte <strong>MÜSSEN</strong> aus dem folgenden Vokabular stammen (HVD-Kategorien).</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="sv-dcatap-hvdCategory-values" open>
                 <summary>Erlaubte Werte – HVD-Kategorien (6)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://data.europa.eu/bna/c_164e0bf5"><code>c_164e0bf5</code></a></td><td>Meteorologie</td></tr><tr><td><a href="http://data.europa.eu/bna/c_a9135398"><code>c_a9135398</code></a></td><td>Unternehmen und Eigentümerschaft von Unternehmen</td></tr><tr><td><a href="http://data.europa.eu/bna/c_ac64a52d"><code>c_ac64a52d</code></a></td><td>Georaum</td></tr><tr><td><a href="http://data.europa.eu/bna/c_b79e35eb"><code>c_b79e35eb</code></a></td><td>Mobilität</td></tr><tr><td><a href="http://data.europa.eu/bna/c_dd313021"><code>c_dd313021</code></a></td><td>Erdbeobachtung und Umwelt</td></tr><tr><td><a href="http://data.europa.eu/bna/c_e1da4e07"><code>c_e1da4e07</code></a></td><td>Statistik</td></tr></tbody></table>
             </details>
@@ -1792,6 +1808,11 @@
             <h5>Zugangsbeschränkung <code>dct:accessRights</code> <span class="badge-o">optional</span> </h5>
             <p class="prop-desc">Informationen zum Zugang oder zu Beschränkungen aufgrund von Datenschutz, Sicherheit oder anderen Richtlinien.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://purl.org/dc/terms/accessRights">dct:accessRights</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>optional · <code>0..1</code></dd></dl>
+            <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://publications.europa.eu/resource/authority/access-right">Access Rights Named Authority List</a></p><p>Die Werte <strong>SOLLTEN</strong> aus dem folgenden kontrollierten Vokabular stammen.</p><p>Es soll einer der folgenden Werte verwendet werden: PUBLIC, RESTRICTED, NON_PUBLIC.</p></div>
+            <details class="vocab-choices" id="sv-dct-accessRights-values" open>
+                <summary>Erlaubte Werte (3)</summary>
+                <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://publications.europa.eu/resource/authority/access-right/PUBLIC"><code>PUBLIC</code></a></td><td>Öffentlich</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/access-right/RESTRICTED"><code>RESTRICTED</code></a></td><td>Eingeschränkt</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/access-right/NON_PUBLIC"><code>NON_PUBLIC</code></a></td><td>Nicht öffentlich</td></tr></tbody></table>
+            </details>
             <details class="orig"><summary>Originaltext (DCAT-AP 3.0.1)</summary><p lang="en"><strong>Definition:</strong> Information regarding access or restrictions based on privacy, security, or other policies.</p></details>
             </section>
             <section class="prop-entry" id="sv-dcatap-applicableLegislation">
@@ -1856,7 +1877,7 @@
             <p class="prop-hvd"><strong>Hochwertige Datensätze (HVD):</strong> Artikel 3 Absatz 3 legt fest, dass die Nutzungsbedingungen bereitgestellt werden sollten. Gemäß den Leitlinien für rechtliche Informationen in DCAT-AP HVD wird dies vorzugsweise durch Angabe einer Lizenz erfüllt. Alternativ können Rechte verwendet werden.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://purl.org/dc/terms/license">dct:license</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>optional · <code>0..1</code></dd><dt>HVD-DCAT-AP</dt><dd><code>0..1</code> für hochwertige Datensätze</dd></dl>
             <div class="vocab-block"><p><strong>Hinweis:</strong> DCAT-AP 3.0.1 schreibt für <code>dct:license</code> kein kontrolliertes Vokabular vor (Wertebereich: Lizenzdokument, <code>dct:LicenseDocument</code>). Die folgenden Creative-Commons-Lizenzen sind die in Österreich üblichen Werte.</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="sv-dct-license-values" open>
                 <summary>In Österreich übliche Lizenzen (7)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://creativecommons.org/licenses/by/4.0/"><code>by/4.0</code></a></td><td>CC BY 4.0 (Attribution)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc/4.0/"><code>by-nc/4.0</code></a></td><td>CC BY-NC 4.0 (Attribution, Non-Commercial)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc-nd/4.0/"><code>by-nc-nd/4.0</code></a></td><td>CC BY-NC-ND 4.0 (Attribution, Non-Commercial, No Derivative Works)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><code>by-nc-sa/4.0</code></a></td><td>CC BY-NC-SA 4.0 (Attribution, Non-Commercial, Share Alike)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-nd/4.0/"><code>by-nd/4.0</code></a></td><td>CC BY-ND 4.0 (Attribution, No Derivative Works)</td></tr><tr><td><a href="http://creativecommons.org/licenses/by-sa/4.0/"><code>by-sa/4.0</code></a></td><td>CC BY-SA 4.0 (Attribution, Share Alike)</td></tr><tr><td><a href="http://creativecommons.org/publicdomain/zero/1.0/"><code>zero/1.0</code></a></td><td>CC0 1.0 (Public Domain Dedication, No Copyright)</td></tr></tbody></table>
             </details>
@@ -1882,7 +1903,7 @@
             <p class="prop-usage"><strong>Verwendungshinweis:</strong> Ein Datendienst kann mit mehreren Themen verknüpft sein.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://www.w3.org/ns/dcat#theme">dcat:theme</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..n</code></dd><dt>Typ / Bereich</dt><dd>URI-Referenz</dd><dt>DCAT-AP 3.0.1</dt><dd>empfohlen · <code>0..n</code></dd></dl>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://publications.europa.eu/resource/authority/data-theme">Dataset Theme Vocabulary</a></p><p>Mindestens ein Wert <strong>MUSS</strong> aus dem folgenden kontrollierten Vokabular stammen.</p><p>Als Werte für diese Eigenschaft sind die URIs der Konzepte des Vokabulars zu verwenden.</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="sv-dcat-theme-values" open>
                 <summary>Erlaubte Werte – EU Data Theme (13)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/AGRI"><code>AGRI</code></a></td><td>Landwirtschaft, Fischerei, Forstwirtschaft und Nahrungsmittel</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/ECON"><code>ECON</code></a></td><td>Wirtschaft und Finanzen</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/EDUC"><code>EDUC</code></a></td><td>Bildung, Kultur und Sport</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/ENER"><code>ENER</code></a></td><td>Energie</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/ENVI"><code>ENVI</code></a></td><td>Umwelt</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/GOVE"><code>GOVE</code></a></td><td>Regierung und öffentlicher Sektor</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/HEAL"><code>HEAL</code></a></td><td>Gesundheit</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/INTR"><code>INTR</code></a></td><td>Internationale Angelegenheiten</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/JUST"><code>JUST</code></a></td><td>Justiz, Rechtssystem und öffentliche Sicherheit</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/SOCI"><code>SOCI</code></a></td><td>Bevölkerung und Gesellschaft</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/REGI"><code>REGI</code></a></td><td>Regionen und Städte</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/TECH"><code>TECH</code></a></td><td>Wissenschaft und Technologie</td></tr><tr><td><a href="http://publications.europa.eu/resource/authority/data-theme/TRAN"><code>TRAN</code></a></td><td>Verkehr</td></tr></tbody></table>
             </details>
@@ -1946,7 +1967,7 @@
                     <td><code><a href="http://purl.org/dc/terms/spatial">dct:spatial</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/continent/">Continents</a>, <a href="http://publications.europa.eu/resource/authority/country">Countries</a>, <a href="http://publications.europa.eu/resource/authority/place/">Places</a>, <a href="http://sws.geonames.org/">Geonames</a></span></td>
                     <td>Eine geografische Region, die von der Datensatzreihe abgedeckt wird.</td>
                 </tr>
                 <tr>
@@ -1954,7 +1975,7 @@
                     <td><code><a href="http://purl.org/dc/terms/publisher">dct:publisher</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..1</td>
-                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)</td>
+                    <td>Ressource (<a href="#prop-agent">foaf:Agent</a>)<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/corporate-body">Corporate bodies</a></span></td>
                     <td>Eine Einheit (Organisation), die für die Kohärenz der Datensatzreihe verantwortlich ist</td>
                 </tr>
                 <tr>
@@ -1970,7 +1991,7 @@
                     <td><code><a href="http://purl.org/dc/terms/accrualPeriodicity">dct:accrualPeriodicity</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..1</td>
-                    <td>URI-Referenz</td>
+                    <td>URI-Referenz<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/frequency">Frequency</a></span></td>
                     <td>Die Frequenz, mit der die Datensatzreihe aktualisiert wird.</td>
                 </tr>
                 <tr>
@@ -2147,7 +2168,7 @@
                     <td><code><a href="http://purl.org/dc/terms/language">dct:language</a></code></td>
                     <td><span class="badge-o">optional</span></td>
                     <td>0..n</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://publications.europa.eu/resource/authority/language">Languages</a></span></td>
                     <td>Eine Sprache, die in den textuellen Metadaten verwendet wird, die Titel, Beschreibungen usw. der katalogisierten Ressource beschreiben.</td>
                 </tr>
                 <tr>
@@ -2279,7 +2300,7 @@
                     <td><code><a href="http://purl.org/dc/terms/type">dct:type</a></code></td>
                     <td><span class="badge-r">empfohlen</span></td>
                     <td>0..1</td>
-                    <td>Ressource</td>
+                    <td>Ressource<span class="voc-ref">Vokabular: <a href="http://purl.org/adms/publishertype/1.0">ADMS publisher type</a> · <a href="#ag-dct-type-values">Werte</a></span></td>
                     <td>Die Art des Akteurs.</td>
                 </tr>
                 <tr>
@@ -2324,7 +2345,7 @@
             <p class="prop-desc">Die Art des Akteurs.</p>
             <dl class="prop-facts"><dt>Eigenschaft</dt><dd><code><a href="http://purl.org/dc/terms/type">dct:type</a></code></dd><dt>Kardinalität (AT)</dt><dd><code>0..1</code></dd><dt>Typ / Bereich</dt><dd>Ressource</dd><dt>DCAT-AP 3.0.1</dt><dd>empfohlen · <code>0..1</code></dd></dl>
             <div class="vocab-block"><p><strong>Kontrolliertes Vokabular:</strong> <a href="http://purl.org/adms/publishertype/1.0">ADMS publisher type</a></p><p>Die Werte <strong>SOLLTEN</strong> aus dem folgenden kontrollierten Vokabular stammen.</p><p>Die Begriffe des ADMS-Vokabulars für Herausgebertypen sind in der ADMS-Spezifikation enthalten.</p></div>
-            <details class="vocab-choices" open>
+            <details class="vocab-choices" id="ag-dct-type-values" open>
                 <summary>Erlaubte Werte (11)</summary>
                 <table class="simple choices-table"><thead><tr><th>Wert (URI)</th><th>Bezeichnung</th></tr></thead><tbody><tr><td><a href="http://purl.org/adms/publishertype/Academia-ScientificOrganisation"><code>Academia-ScientificOrganisation</code></a></td><td>Akademie/Wissenschaftliche Organisation</td></tr><tr><td><a href="http://purl.org/adms/publishertype/Company"><code>Company</code></a></td><td>Unternehmen</td></tr><tr><td><a href="http://purl.org/adms/publishertype/IndustryConsortium"><code>IndustryConsortium</code></a></td><td>Industriekonsortium</td></tr><tr><td><a href="http://purl.org/adms/publishertype/LocalAuthority"><code>LocalAuthority</code></a></td><td>Lokale Behörde/Bezirk/Gemeinde</td></tr><tr><td><a href="http://purl.org/adms/publishertype/NationalAuthority"><code>NationalAuthority</code></a></td><td>Nationale Behörde</td></tr><tr><td><a href="http://purl.org/adms/publishertype/NonGovernmentalOrganisation"><code>NonGovernmentalOrganisation</code></a></td><td>Nicht-Regierungs-Organisation</td></tr><tr><td><a href="http://purl.org/adms/publishertype/NonProfitOrganisation"><code>NonProfitOrganisation</code></a></td><td>Non-Profit-Organisation</td></tr><tr><td><a href="http://purl.org/adms/publishertype/PrivateIndividual(s)"><code>PrivateIndividual(s)</code></a></td><td>Privatperson(en)</td></tr><tr><td><a href="http://purl.org/adms/publishertype/RegionalAuthority"><code>RegionalAuthority</code></a></td><td>Regionale Behörde/Bundesland</td></tr><tr><td><a href="http://purl.org/adms/publishertype/StandardisationBody"><code>StandardisationBody</code></a></td><td>Standardisierungsorganisation</td></tr><tr><td><a href="http://purl.org/adms/publishertype/SupraNationalAuthority"><code>SupraNationalAuthority</code></a></td><td>Supranationale/Überstaatliche Behörde</td></tr></tbody></table>
             </details>
