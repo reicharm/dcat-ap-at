@@ -19,5 +19,8 @@ python3 tools/build_vocab.py
 | --- | --- | --- |
 | [Erhebungsform](concept/erhebungsform/index.html) | `http://dcat-ap.at/concept/erhebungsform/` | `dcterms:type` an `prov:Activity` (`prov:wasGeneratedBy`) eines Datenprodukts |
 | [Ressourcentyp](concept/resourcetype/index.html) | `http://dcat-ap.at/concept/resourcetype/` | `dcterms:type` an `dcat:Dataset`; `Dataproduct` kennzeichnet ein Datenprodukt |
+| [Inhaltlicher Merkmalstyp](concept/merkmalstyp/index.html) | `http://dcat-ap.at/concept/merkmalstyp/` | `dcterms:type` an einem Merkmal (`dcatat:Variable`); bestimmt die StatDCAT-AP-Rolle (dimension, measure, attribute) |
+| [Erhebungsart](concept/erhebungsart/index.html) | `http://dcat-ap.at/concept/erhebungsart/` | `dcatat:collectionMode` an einem erhobenen Merkmal |
+| [Typ der Flagvariable](concept/flagtyp/index.html) | `http://dcat-ap.at/concept/flagtyp/` | `dcatat:flagType` an einer Flagvariable |
 
 Die Konzept-URIs lösen erst auf, wenn `dcat-ap.at` auf diese Seiten weiterleitet.

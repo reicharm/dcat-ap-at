@@ -1,0 +1,57 @@
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix flag:    <http://dcat-ap.at/concept/flagtyp/> .
+
+# Vokabular "Typ der Flagvariable" für die Klasse Merkmale (DZG-Metadatenmodell).
+# Verwendung: Merkmal (dcatat:Variable) dcatat:flagType flag:… ,
+# verpflichtend bei dcterms:type <http://dcat-ap.at/concept/merkmalstyp/flag>.
+# Weitere Typen: flag:andere mit Freitext in dcatat:flagTypeDescription.
+
+flag:
+    a skos:ConceptScheme ;
+    dcterms:title "Typ der Flagvariable"@de , "Flag variable type"@en ;
+    skos:prefLabel "Typ der Flagvariable"@de , "Flag variable type"@en ;
+    dcterms:description "Arten von Flagvariablen, die zusätzliche Informationen zu einem anderen Merkmal des Datensatzes liefern. Teil des DZG-Metadatenmodells (Klasse Merkmale)."@de ,
+        "Kinds of flag variables giving additional information on another variable of the dataset. Part of the DZG metadata model (class Variables)."@en ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    owl:versionInfo "0.1" ;
+    skos:hasTopConcept flag:imputation , flag:ausreisser , flag:geheimhaltung , flag:missing , flag:andere .
+
+flag:imputation
+    a skos:Concept ; skos:inScheme flag: ; skos:topConceptOf flag: ;
+    skos:notation "imputation" ;
+    skos:prefLabel "Imputations-Flagvariable"@de , "imputation flag"@en ;
+    skos:definition "Kennzeichnet, ob der Wert des referenzierten Merkmals imputiert wurde."@de ,
+        "Indicates whether the value of the referenced variable was imputed."@en .
+
+flag:ausreisser
+    a skos:Concept ; skos:inScheme flag: ; skos:topConceptOf flag: ;
+    skos:notation "ausreisser" ;
+    skos:prefLabel "Ausreißer-Flagvariable"@de , "outlier flag"@en ;
+    skos:definition "Kennzeichnet, ob der Wert des referenzierten Merkmals einen Ausreißer darstellt."@de ,
+        "Indicates whether the value of the referenced variable is an outlier."@en .
+
+flag:geheimhaltung
+    a skos:Concept ; skos:inScheme flag: ; skos:topConceptOf flag: ;
+    skos:notation "geheimhaltung" ;
+    skos:prefLabel "Geheimhaltungs-Flagvariable"@de , "confidentiality flag"@en ;
+    skos:definition "Kennzeichnet, ob der Wert des referenzierten Merkmals der Geheimhaltung unterliegt."@de ,
+        "Indicates whether the value of the referenced variable is confidential."@en .
+
+flag:missing
+    a skos:Concept ; skos:inScheme flag: ; skos:topConceptOf flag: ;
+    skos:notation "missing" ;
+    skos:prefLabel "Missing-Flagvariable"@de , "missing value flag"@en ;
+    skos:definition "Kennzeichnet, ob und warum der Wert des referenzierten Merkmals fehlt."@de ,
+        "Indicates whether and why the value of the referenced variable is missing."@en .
+
+flag:andere
+    a skos:Concept ; skos:inScheme flag: ; skos:topConceptOf flag: ;
+    skos:notation "andere" ;
+    skos:prefLabel "andere"@de , "other"@en ;
+    skos:definition "Ein Flagtyp, der keinem anderen Konzept dieses Vokabulars entspricht."@de ,
+        "A flag type not covered by any other concept of this vocabulary."@en ;
+    skos:scopeNote "Der Flagtyp wird in dcatat:flagTypeDescription beschrieben."@de ,
+        "The flag type is described in dcatat:flagTypeDescription."@en .

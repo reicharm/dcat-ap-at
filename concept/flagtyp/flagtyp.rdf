@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/flagtyp/imputation">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://dcat-ap.at/concept/flagtyp/">
+        <dcterms:title xml:lang="de">Typ der Flagvariable</dcterms:title>
+        <dcterms:title xml:lang="en">Flag variable type</dcterms:title>
+        <skos:prefLabel xml:lang="de">Typ der Flagvariable</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">Flag variable type</skos:prefLabel>
+        <dcterms:description xml:lang="de">Arten von Flagvariablen, die zusätzliche Informationen zu einem anderen Merkmal des Datensatzes liefern. Teil des DZG-Metadatenmodells (Klasse Merkmale).</dcterms:description>
+        <dcterms:description xml:lang="en">Kinds of flag variables giving additional information on another variable of the dataset. Part of the DZG metadata model (class Variables).</dcterms:description>
+        <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dcterms:created>
+        <owl:versionInfo>0.1</owl:versionInfo>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/flagtyp/imputation"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/flagtyp/ausreisser"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/flagtyp/geheimhaltung"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/flagtyp/missing"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/flagtyp/andere"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:notation>imputation</skos:notation>
+    <skos:prefLabel xml:lang="de">Imputations-Flagvariable</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">imputation flag</skos:prefLabel>
+    <skos:definition xml:lang="de">Kennzeichnet, ob der Wert des referenzierten Merkmals imputiert wurde.</skos:definition>
+    <skos:definition xml:lang="en">Indicates whether the value of the referenced variable was imputed.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/flagtyp/missing">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:notation>missing</skos:notation>
+    <skos:prefLabel xml:lang="de">Missing-Flagvariable</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">missing value flag</skos:prefLabel>
+    <skos:definition xml:lang="de">Kennzeichnet, ob und warum der Wert des referenzierten Merkmals fehlt.</skos:definition>
+    <skos:definition xml:lang="en">Indicates whether and why the value of the referenced variable is missing.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/flagtyp/andere">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:notation>andere</skos:notation>
+    <skos:prefLabel xml:lang="de">andere</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">other</skos:prefLabel>
+    <skos:definition xml:lang="de">Ein Flagtyp, der keinem anderen Konzept dieses Vokabulars entspricht.</skos:definition>
+    <skos:definition xml:lang="en">A flag type not covered by any other concept of this vocabulary.</skos:definition>
+    <skos:scopeNote xml:lang="de">Der Flagtyp wird in dcatat:flagTypeDescription beschrieben.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">The flag type is described in dcatat:flagTypeDescription.</skos:scopeNote>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/flagtyp/geheimhaltung">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:notation>geheimhaltung</skos:notation>
+    <skos:prefLabel xml:lang="de">Geheimhaltungs-Flagvariable</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">confidentiality flag</skos:prefLabel>
+    <skos:definition xml:lang="de">Kennzeichnet, ob der Wert des referenzierten Merkmals der Geheimhaltung unterliegt.</skos:definition>
+    <skos:definition xml:lang="en">Indicates whether the value of the referenced variable is confidential.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/flagtyp/ausreisser">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/flagtyp/"/>
+    <skos:notation>ausreisser</skos:notation>
+    <skos:prefLabel xml:lang="de">Ausreißer-Flagvariable</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">outlier flag</skos:prefLabel>
+    <skos:definition xml:lang="de">Kennzeichnet, ob der Wert des referenzierten Merkmals einen Ausreißer darstellt.</skos:definition>
+    <skos:definition xml:lang="en">Indicates whether the value of the referenced variable is an outlier.</skos:definition>
+  </skos:Concept>
+</rdf:RDF>

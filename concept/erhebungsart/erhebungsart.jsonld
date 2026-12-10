@@ -1,0 +1,183 @@
+[
+  {
+    "@id": "http://dcat-ap.at/concept/erhebungsart/primaer",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Das Merkmal wurde für diesen Zweck direkt erhoben (Primärerhebung)."
+      },
+      {
+        "@language": "en",
+        "@value": "The variable was collected directly for this purpose (primary survey)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "primaer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "primär erhoben"
+      },
+      {
+        "@language": "en",
+        "@value": "primary collection"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/erhebungsart/sekundaer",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Das Merkmal stammt aus einer vorhandenen Datenquelle, z. B. einem Register oder Verwaltungsdaten."
+      },
+      {
+        "@language": "en",
+        "@value": "The variable comes from an existing data source, e.g. a register or administrative data."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "sekundaer"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "sekundär genutzt"
+      },
+      {
+        "@language": "en",
+        "@value": "secondary use"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/erhebungsart/",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-10"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "de",
+        "@value": "Herkunft eines erhobenen Merkmals: primär erhoben, sekundär genutzt oder beides. Teil des DZG-Metadatenmodells (Klasse Merkmale)."
+      },
+      {
+        "@language": "en",
+        "@value": "Origin of a collected variable: primary collection, secondary use or both. Part of the DZG metadata model (class Variables)."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "de",
+        "@value": "Erhebungsart"
+      },
+      {
+        "@language": "en",
+        "@value": "Collection mode"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "0.1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/primaer"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/sekundaer"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/mischform"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Erhebungsart"
+      },
+      {
+        "@language": "en",
+        "@value": "Collection mode"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/erhebungsart/mischform",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Das Merkmal beruht teils auf einer Primärerhebung, teils auf Sekundärdaten."
+      },
+      {
+        "@language": "en",
+        "@value": "The variable is based partly on a primary survey and partly on secondary data."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "mischform"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Mischform (primär/sekundär)"
+      },
+      {
+        "@language": "en",
+        "@value": "mixed (primary/secondary)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/erhebungsart/"
+      }
+    ]
+  }
+]

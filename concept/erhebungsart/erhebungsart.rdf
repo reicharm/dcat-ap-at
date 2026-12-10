@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/erhebungsart/mischform">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://dcat-ap.at/concept/erhebungsart/">
+        <dcterms:title xml:lang="de">Erhebungsart</dcterms:title>
+        <dcterms:title xml:lang="en">Collection mode</dcterms:title>
+        <skos:prefLabel xml:lang="de">Erhebungsart</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">Collection mode</skos:prefLabel>
+        <dcterms:description xml:lang="de">Herkunft eines erhobenen Merkmals: primär erhoben, sekundär genutzt oder beides. Teil des DZG-Metadatenmodells (Klasse Merkmale).</dcterms:description>
+        <dcterms:description xml:lang="en">Origin of a collected variable: primary collection, secondary use or both. Part of the DZG metadata model (class Variables).</dcterms:description>
+        <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dcterms:created>
+        <owl:versionInfo>0.1</owl:versionInfo>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/erhebungsart/primaer"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/erhebungsart/sekundaer"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/erhebungsart/mischform"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/erhebungsart/"/>
+    <skos:notation>mischform</skos:notation>
+    <skos:prefLabel xml:lang="de">Mischform (primär/sekundär)</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">mixed (primary/secondary)</skos:prefLabel>
+    <skos:definition xml:lang="de">Das Merkmal beruht teils auf einer Primärerhebung, teils auf Sekundärdaten.</skos:definition>
+    <skos:definition xml:lang="en">The variable is based partly on a primary survey and partly on secondary data.</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/erhebungsart/primaer">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/erhebungsart/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/erhebungsart/"/>
+    <skos:notation>primaer</skos:notation>
+    <skos:prefLabel xml:lang="de">primär erhoben</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">primary collection</skos:prefLabel>
+    <skos:definition xml:lang="de">Das Merkmal wurde für diesen Zweck direkt erhoben (Primärerhebung).</skos:definition>
+    <skos:definition xml:lang="en">The variable was collected directly for this purpose (primary survey).</skos:definition>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/erhebungsart/sekundaer">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/erhebungsart/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/erhebungsart/"/>
+    <skos:notation>sekundaer</skos:notation>
+    <skos:prefLabel xml:lang="de">sekundär genutzt</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">secondary use</skos:prefLabel>
+    <skos:definition xml:lang="de">Das Merkmal stammt aus einer vorhandenen Datenquelle, z. B. einem Register oder Verwaltungsdaten.</skos:definition>
+    <skos:definition xml:lang="en">The variable comes from an existing data source, e.g. a register or administrative data.</skos:definition>
+  </skos:Concept>
+</rdf:RDF>

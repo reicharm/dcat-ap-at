@@ -1,0 +1,281 @@
+[
+  {
+    "@id": "http://dcat-ap.at/concept/flagtyp/imputation",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Kennzeichnet, ob der Wert des referenzierten Merkmals imputiert wurde."
+      },
+      {
+        "@language": "en",
+        "@value": "Indicates whether the value of the referenced variable was imputed."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "imputation"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Imputations-Flagvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "imputation flag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/flagtyp/andere",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Ein Flagtyp, der keinem anderen Konzept dieses Vokabulars entspricht."
+      },
+      {
+        "@language": "en",
+        "@value": "A flag type not covered by any other concept of this vocabulary."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "andere"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "andere"
+      },
+      {
+        "@language": "en",
+        "@value": "other"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "de",
+        "@value": "Der Flagtyp wird in dcatat:flagTypeDescription beschrieben."
+      },
+      {
+        "@language": "en",
+        "@value": "The flag type is described in dcatat:flagTypeDescription."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/flagtyp/missing",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Kennzeichnet, ob und warum der Wert des referenzierten Merkmals fehlt."
+      },
+      {
+        "@language": "en",
+        "@value": "Indicates whether and why the value of the referenced variable is missing."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "missing"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Missing-Flagvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "missing value flag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/flagtyp/geheimhaltung",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Kennzeichnet, ob der Wert des referenzierten Merkmals der Geheimhaltung unterliegt."
+      },
+      {
+        "@language": "en",
+        "@value": "Indicates whether the value of the referenced variable is confidential."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "geheimhaltung"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Geheimhaltungs-Flagvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "confidentiality flag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/flagtyp/ausreisser",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Kennzeichnet, ob der Wert des referenzierten Merkmals einen Ausreißer darstellt."
+      },
+      {
+        "@language": "en",
+        "@value": "Indicates whether the value of the referenced variable is an outlier."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "ausreisser"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Ausreißer-Flagvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "outlier flag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/flagtyp/",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-10"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "de",
+        "@value": "Arten von Flagvariablen, die zusätzliche Informationen zu einem anderen Merkmal des Datensatzes liefern. Teil des DZG-Metadatenmodells (Klasse Merkmale)."
+      },
+      {
+        "@language": "en",
+        "@value": "Kinds of flag variables giving additional information on another variable of the dataset. Part of the DZG metadata model (class Variables)."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "de",
+        "@value": "Typ der Flagvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "Flag variable type"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "0.1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/imputation"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/ausreisser"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/geheimhaltung"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/missing"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/flagtyp/andere"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Typ der Flagvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "Flag variable type"
+      }
+    ]
+  }
+]

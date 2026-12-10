@@ -1,0 +1,68 @@
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix mt:      <http://dcat-ap.at/concept/merkmalstyp/> .
+
+# Vokabular "Inhaltlicher Merkmalstyp" für die Klasse Merkmale (DZG-Metadatenmodell).
+# Verwendung: Merkmal (dcatat:Variable) dcterms:type mt:… .
+# Die Typisierung ist auf Mikrodatensätze zugeschnitten. Die Rolle nach StatDCAT-AP
+# (s1n:dimension, s1n:measure, s1n:attribute) steht je Konzept in skos:note.
+
+mt:
+    a skos:ConceptScheme ;
+    dcterms:title "Inhaltlicher Merkmalstyp"@de , "Variable type"@en ;
+    skos:prefLabel "Inhaltlicher Merkmalstyp"@de , "Variable type"@en ;
+    dcterms:description "Typen von Merkmalen (Variablen) eines Datensatzes. Inhaltliche Merkmale sind erhobene und abgeleitete Merkmale; nicht inhaltliche Merkmale sind technische Variablen, Schlüsselvariablen, Flagvariablen und andere. Teil des DZG-Metadatenmodells (Klasse Merkmale)."@de ,
+        "Types of variables of a dataset. Substantive variables are collected and derived variables; non-substantive variables are technical, key, flag and other variables. Part of the DZG metadata model (class Variables)."@en ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    owl:versionInfo "0.1" ;
+    skos:hasTopConcept mt:erhoben , mt:abgeleitet , mt:technisch , mt:schluessel , mt:flag , mt:andere .
+
+mt:erhoben
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "erhoben" ;
+    skos:prefLabel "erhobenes Merkmal"@de , "collected variable"@en ;
+    skos:definition "Inhaltliches Merkmal, das aus einer Primärerhebung oder aus einer Sekundärdatenquelle stammt."@de ,
+        "Substantive variable taken from a primary survey or a secondary data source."@en ;
+    skos:note "StatDCAT-AP: s1n:measure"@de , "StatDCAT-AP: s1n:measure"@en .
+
+mt:abgeleitet
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "abgeleitet" ;
+    skos:prefLabel "abgeleitetes Merkmal"@de , "derived variable"@en ;
+    skos:definition "Inhaltliches Merkmal, das aus erhobenen Merkmalen berechnet oder abgeleitet wurde, z. B. „Ausgaben pro Tag“ aus „Gesamtausgaben“ und „Reisedauer“."@de ,
+        "Substantive variable computed or derived from collected variables."@en ;
+    skos:note "StatDCAT-AP: s1n:measure"@de , "StatDCAT-AP: s1n:measure"@en .
+
+mt:technisch
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "technisch" ;
+    skos:prefLabel "technische Variable"@de , "technical variable"@en ;
+    skos:definition "Nicht inhaltliches Merkmal technischer Natur, z. B. Zeitstempel, Laufnummer, Hochrechnungsgewicht."@de ,
+        "Non-substantive variable of technical nature, e.g. timestamp, sequence number, weight."@en ;
+    skos:note "StatDCAT-AP: s1n:attribute"@de , "StatDCAT-AP: s1n:attribute"@en .
+
+mt:schluessel
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "schluessel" ;
+    skos:prefLabel "Schlüsselvariable"@de , "key variable"@en ;
+    skos:definition "Nicht inhaltliches Merkmal, das einen Eintrag des Datensatzes identifiziert."@de ,
+        "Non-substantive variable that identifies a record of the dataset."@en ;
+    skos:note "StatDCAT-AP: s1n:dimension"@de , "StatDCAT-AP: s1n:dimension"@en .
+
+mt:flag
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "flag" ;
+    skos:prefLabel "Flagvariable"@de , "flag variable"@en ;
+    skos:definition "Nicht inhaltliches Merkmal mit zusätzlichen Informationen zu einem anderen Merkmal des Datensatzes, z. B. ob es imputiert wurde oder einen Ausreißer darstellt."@de ,
+        "Non-substantive variable giving additional information on another variable of the dataset, e.g. whether it was imputed or is an outlier."@en ;
+    skos:note "StatDCAT-AP: s1n:attribute"@de , "StatDCAT-AP: s1n:attribute"@en .
+
+mt:andere
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "andere" ;
+    skos:prefLabel "andere"@de , "other"@en ;
+    skos:definition "Ein Merkmal, das keinem anderen Typ dieses Vokabulars entspricht."@de ,
+        "A variable not covered by any other type of this vocabulary."@en ;
+    skos:note "StatDCAT-AP: s1n:attribute"@de , "StatDCAT-AP: s1n:attribute"@en .

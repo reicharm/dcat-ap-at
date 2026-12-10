@@ -1,0 +1,40 @@
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix eha:     <http://dcat-ap.at/concept/erhebungsart/> .
+
+# Vokabular "Erhebungsart" für die Klasse Merkmale (DZG-Metadatenmodell).
+# Verwendung: Merkmal (dcatat:Variable) dcatat:collectionMode eha:… ,
+# verpflichtend bei dcterms:type <http://dcat-ap.at/concept/merkmalstyp/erhoben>.
+
+eha:
+    a skos:ConceptScheme ;
+    dcterms:title "Erhebungsart"@de , "Collection mode"@en ;
+    skos:prefLabel "Erhebungsart"@de , "Collection mode"@en ;
+    dcterms:description "Herkunft eines erhobenen Merkmals: primär erhoben, sekundär genutzt oder beides. Teil des DZG-Metadatenmodells (Klasse Merkmale)."@de ,
+        "Origin of a collected variable: primary collection, secondary use or both. Part of the DZG metadata model (class Variables)."@en ;
+    dcterms:created "2026-12-10"^^xsd:date ;
+    owl:versionInfo "0.1" ;
+    skos:hasTopConcept eha:primaer , eha:sekundaer , eha:mischform .
+
+eha:primaer
+    a skos:Concept ; skos:inScheme eha: ; skos:topConceptOf eha: ;
+    skos:notation "primaer" ;
+    skos:prefLabel "primär erhoben"@de , "primary collection"@en ;
+    skos:definition "Das Merkmal wurde für diesen Zweck direkt erhoben (Primärerhebung)."@de ,
+        "The variable was collected directly for this purpose (primary survey)."@en .
+
+eha:sekundaer
+    a skos:Concept ; skos:inScheme eha: ; skos:topConceptOf eha: ;
+    skos:notation "sekundaer" ;
+    skos:prefLabel "sekundär genutzt"@de , "secondary use"@en ;
+    skos:definition "Das Merkmal stammt aus einer vorhandenen Datenquelle, z. B. einem Register oder Verwaltungsdaten."@de ,
+        "The variable comes from an existing data source, e.g. a register or administrative data."@en .
+
+eha:mischform
+    a skos:Concept ; skos:inScheme eha: ; skos:topConceptOf eha: ;
+    skos:notation "mischform" ;
+    skos:prefLabel "Mischform (primär/sekundär)"@de , "mixed (primary/secondary)"@en ;
+    skos:definition "Das Merkmal beruht teils auf einer Primärerhebung, teils auf Sekundärdaten."@de ,
+        "The variable is based partly on a primary survey and partly on secondary data."@en .

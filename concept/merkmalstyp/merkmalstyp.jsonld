@@ -1,0 +1,375 @@
+[
+  {
+    "@id": "http://dcat-ap.at/concept/merkmalstyp/andere",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Ein Merkmal, das keinem anderen Typ dieses Vokabulars entspricht."
+      },
+      {
+        "@language": "en",
+        "@value": "A variable not covered by any other type of this vocabulary."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "andere"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#note": [
+      {
+        "@language": "de",
+        "@value": "StatDCAT-AP: s1n:attribute"
+      },
+      {
+        "@language": "en",
+        "@value": "StatDCAT-AP: s1n:attribute"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "andere"
+      },
+      {
+        "@language": "en",
+        "@value": "other"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/merkmalstyp/",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-10"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "de",
+        "@value": "Typen von Merkmalen (Variablen) eines Datensatzes. Inhaltliche Merkmale sind erhobene und abgeleitete Merkmale; nicht inhaltliche Merkmale sind technische Variablen, Schlüsselvariablen, Flagvariablen und andere. Teil des DZG-Metadatenmodells (Klasse Merkmale)."
+      },
+      {
+        "@language": "en",
+        "@value": "Types of variables of a dataset. Substantive variables are collected and derived variables; non-substantive variables are technical, key, flag and other variables. Part of the DZG metadata model (class Variables)."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "de",
+        "@value": "Inhaltlicher Merkmalstyp"
+      },
+      {
+        "@language": "en",
+        "@value": "Variable type"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "0.1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/erhoben"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/abgeleitet"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/technisch"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/schluessel"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/flag"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/andere"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Inhaltlicher Merkmalstyp"
+      },
+      {
+        "@language": "en",
+        "@value": "Variable type"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/merkmalstyp/technisch",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Nicht inhaltliches Merkmal technischer Natur, z. B. Zeitstempel, Laufnummer, Hochrechnungsgewicht."
+      },
+      {
+        "@language": "en",
+        "@value": "Non-substantive variable of technical nature, e.g. timestamp, sequence number, weight."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "technisch"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#note": [
+      {
+        "@language": "de",
+        "@value": "StatDCAT-AP: s1n:attribute"
+      },
+      {
+        "@language": "en",
+        "@value": "StatDCAT-AP: s1n:attribute"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "technische Variable"
+      },
+      {
+        "@language": "en",
+        "@value": "technical variable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/merkmalstyp/schluessel",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Nicht inhaltliches Merkmal, das einen Eintrag des Datensatzes identifiziert."
+      },
+      {
+        "@language": "en",
+        "@value": "Non-substantive variable that identifies a record of the dataset."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "schluessel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#note": [
+      {
+        "@language": "de",
+        "@value": "StatDCAT-AP: s1n:dimension"
+      },
+      {
+        "@language": "en",
+        "@value": "StatDCAT-AP: s1n:dimension"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Schlüsselvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "key variable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/merkmalstyp/erhoben",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Inhaltliches Merkmal, das aus einer Primärerhebung oder aus einer Sekundärdatenquelle stammt."
+      },
+      {
+        "@language": "en",
+        "@value": "Substantive variable taken from a primary survey or a secondary data source."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "erhoben"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#note": [
+      {
+        "@language": "de",
+        "@value": "StatDCAT-AP: s1n:measure"
+      },
+      {
+        "@language": "en",
+        "@value": "StatDCAT-AP: s1n:measure"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "erhobenes Merkmal"
+      },
+      {
+        "@language": "en",
+        "@value": "collected variable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/merkmalstyp/flag",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Nicht inhaltliches Merkmal mit zusätzlichen Informationen zu einem anderen Merkmal des Datensatzes, z. B. ob es imputiert wurde oder einen Ausreißer darstellt."
+      },
+      {
+        "@language": "en",
+        "@value": "Non-substantive variable giving additional information on another variable of the dataset, e.g. whether it was imputed or is an outlier."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "flag"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#note": [
+      {
+        "@language": "de",
+        "@value": "StatDCAT-AP: s1n:attribute"
+      },
+      {
+        "@language": "en",
+        "@value": "StatDCAT-AP: s1n:attribute"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Flagvariable"
+      },
+      {
+        "@language": "en",
+        "@value": "flag variable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/merkmalstyp/abgeleitet",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Inhaltliches Merkmal, das aus erhobenen Merkmalen berechnet oder abgeleitet wurde, z. B. „Ausgaben pro Tag“ aus „Gesamtausgaben“ und „Reisedauer“."
+      },
+      {
+        "@language": "en",
+        "@value": "Substantive variable computed or derived from collected variables."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "abgeleitet"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#note": [
+      {
+        "@language": "de",
+        "@value": "StatDCAT-AP: s1n:measure"
+      },
+      {
+        "@language": "en",
+        "@value": "StatDCAT-AP: s1n:measure"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "abgeleitetes Merkmal"
+      },
+      {
+        "@language": "en",
+        "@value": "derived variable"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/merkmalstyp/"
+      }
+    ]
+  }
+]
