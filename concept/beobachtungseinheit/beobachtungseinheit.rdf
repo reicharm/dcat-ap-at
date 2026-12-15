@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/grundstueck">
+    <skos:inScheme>
+      <skos:ConceptScheme rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/">
+        <dcterms:title xml:lang="de">Beobachtungseinheit</dcterms:title>
+        <dcterms:title xml:lang="en">Unit of observation</dcterms:title>
+        <skos:prefLabel xml:lang="de">Beobachtungseinheit</skos:prefLabel>
+        <skos:prefLabel xml:lang="en">Unit of observation</skos:prefLabel>
+        <dcterms:description xml:lang="de">Einheiten, die in einem Datensatz beobachtet bzw. gezählt werden (Eigenschaft „Einheit“ des Datensatzes). Teil des DZG-Metadatenmodells (Klasse Datensatz).</dcterms:description>
+        <dcterms:description xml:lang="en">Units that are observed or counted in a dataset (property "unit" of the dataset). Part of the DZG metadata model (class Dataset).</dcterms:description>
+        <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-15</dcterms:created>
+        <owl:versionInfo>0.1</owl:versionInfo>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/agrarstatistische-einheit"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/arbeitsstaette"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/beschaeftigungsverhaeltnis"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/betrieb"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/bewegung"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/branche"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/dienstleistung"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/episode"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/fahrzeug"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/familie"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/gebaeude"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/gemeinde"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/grundstueck"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/haushalt"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/kontoposition"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/krebserkrankung"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/lenkberechtigung"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/person"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/produktion"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/politischer-bezirk"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/produkt"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/raster"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/statistisches-unternehmen"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/studium"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/transaktion"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/unternehmen"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/unternehmensgruppe"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/waren-und-produkte"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/warengruppe"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/wohnung"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/zaehlsprengel"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/andere"/>
+      </skos:ConceptScheme>
+    </skos:inScheme>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>grundstueck</skos:notation>
+    <skos:prefLabel xml:lang="de">Grundstücke</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Land parcels</skos:prefLabel>
+    <skos:definition xml:lang="de">Grundstücke laut Grundstücksverzeichnis bzw. Kataster.</skos:definition>
+    <skos:definition xml:lang="en">Land parcels according to the land register or cadastre.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/produktion">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>produktion</skos:notation>
+    <skos:prefLabel xml:lang="de">Pflanzliche bzw. tierische Produktion</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Crop or animal production</skos:prefLabel>
+    <skos:definition xml:lang="de">Erzeugung pflanzlicher oder tierischer Produkte als Beobachtungseinheit.</skos:definition>
+    <skos:definition xml:lang="en">Production of crops or animal products as observation unit.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/gebaeude">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>gebaeude</skos:notation>
+    <skos:prefLabel xml:lang="de">Gebäude</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Building</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelnes Gebäude.</skos:definition>
+    <skos:definition xml:lang="en">Single building.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/unternehmen">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>unternehmen</skos:notation>
+    <skos:prefLabel xml:lang="de">Unternehmen / Rechtliche Einheit</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Enterprise / legal unit</skos:prefLabel>
+    <skos:definition xml:lang="de">Unternehmen als rechtliche Einheit (juristische oder natürliche Person mit wirtschaftlicher Tätigkeit).</skos:definition>
+    <skos:definition xml:lang="en">Enterprise as legal unit (legal or natural person carrying out an economic activity).</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/person">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>person</skos:notation>
+    <skos:prefLabel xml:lang="de">Personen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Persons</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelne Person, unabhängig von demografischen Merkmalen, beruflichem, sozialem oder rechtlichem Status.</skos:definition>
+    <skos:definition xml:lang="en">Individual person, irrespective of demographic characteristics, professional, social or legal status.</skos:definition>
+    <skos:closeMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/2dd4472"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/unternehmensgruppe">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>unternehmensgruppe</skos:notation>
+    <skos:prefLabel xml:lang="de">Unternehmensgruppe</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Enterprise group</skos:prefLabel>
+    <skos:definition xml:lang="de">Verbund rechtlich verbundener Unternehmen unter gemeinsamer Kontrolle.</skos:definition>
+    <skos:definition xml:lang="en">Association of enterprises bound by legal or financial links under common control.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/krebserkrankung">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>krebserkrankung</skos:notation>
+    <skos:prefLabel xml:lang="de">Krebserkrankungen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Cancer cases</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelne gemeldete Krebserkrankung (Neuerkrankung).</skos:definition>
+    <skos:definition xml:lang="en">Single reported cancer case (new diagnosis).</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/kontoposition">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>kontoposition</skos:notation>
+    <skos:prefLabel xml:lang="de">Kontopositionen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Account items</skos:prefLabel>
+    <skos:definition xml:lang="de">Positionen eines Rechnungswesens, z. B. der Volkswirtschaftlichen Gesamtrechnung oder öffentlicher Haushalte.</skos:definition>
+    <skos:definition xml:lang="en">Items of an accounting system, e.g. national accounts or public budgets.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/arbeitsstaette">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>arbeitsstaette</skos:notation>
+    <skos:prefLabel xml:lang="de">Arbeitsstätte / Standort</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Local unit / site</skos:prefLabel>
+    <skos:definition xml:lang="de">Örtlich abgegrenzte Einheit eines Unternehmens, an der eine Tätigkeit ausgeübt wird.</skos:definition>
+    <skos:definition xml:lang="en">Geographically separate part of an enterprise where an activity is carried out.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/episode">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>episode</skos:notation>
+    <skos:prefLabel xml:lang="de">Episoden</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Episodes</skos:prefLabel>
+    <skos:definition xml:lang="de">Zeitlich abgegrenzte Abschnitte, z. B. Erwerbs-, Krankheits- oder Aufenthaltsepisoden.</skos:definition>
+    <skos:definition xml:lang="en">Time-delimited spells, e.g. employment, illness or stay episodes.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/raster">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>raster</skos:notation>
+    <skos:prefLabel xml:lang="de">Raster</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Grid cells</skos:prefLabel>
+    <skos:definition xml:lang="de">Rasterzellen eines regionalstatistischen Rasters.</skos:definition>
+    <skos:definition xml:lang="en">Cells of a statistical grid.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/dienstleistung">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>dienstleistung</skos:notation>
+    <skos:prefLabel xml:lang="de">Dienstleistungen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Services</skos:prefLabel>
+    <skos:definition xml:lang="de">Erbrachte Dienstleistungen als Beobachtungseinheit.</skos:definition>
+    <skos:definition xml:lang="en">Services provided, as observation unit.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/familie">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>familie</skos:notation>
+    <skos:prefLabel xml:lang="de">Familie</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Family</skos:prefLabel>
+    <skos:definition xml:lang="de">Familie im statistischen Sinn (Paar mit oder ohne Kinder, Elternteil mit Kindern).</skos:definition>
+    <skos:definition xml:lang="en">Family in the statistical sense (couple with or without children, lone parent with children).</skos:definition>
+    <skos:closeMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/cefc4f7"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/andere">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>andere</skos:notation>
+    <skos:prefLabel xml:lang="de">andere</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">other</skos:prefLabel>
+    <skos:definition xml:lang="de">Eine Beobachtungseinheit, die keinem anderen Konzept dieses Vokabulars entspricht.</skos:definition>
+    <skos:definition xml:lang="en">An observation unit not covered by any other concept of this vocabulary.</skos:definition>
+    <skos:scopeNote xml:lang="de">Die Einheit wird in dcatat:statUnitDescription am Datensatz beschrieben.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">The unit is described in dcatat:statUnitDescription on the dataset.</skos:scopeNote>
+    <skos:closeMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/studium">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>studium</skos:notation>
+    <skos:prefLabel xml:lang="de">Studium</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Study programme enrolment</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelnes Studium einer Person an einer Hochschule.</skos:definition>
+    <skos:definition xml:lang="en">Single study programme enrolment of a person at a higher education institution.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/lenkberechtigung">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>lenkberechtigung</skos:notation>
+    <skos:prefLabel xml:lang="de">Lenkberechtigung</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Driving licence</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelne Lenkberechtigung (Führerschein) einer Person.</skos:definition>
+    <skos:definition xml:lang="en">Single driving licence of a person.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/waren-und-produkte">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>waren-und-produkte</skos:notation>
+    <skos:prefLabel xml:lang="de">Waren und Produkte</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Goods and products</skos:prefLabel>
+    <skos:definition xml:lang="de">Waren und Produkte, z. B. im Außenhandel.</skos:definition>
+    <skos:definition xml:lang="en">Goods and products, e.g. in external trade.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/betrieb">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>betrieb</skos:notation>
+    <skos:prefLabel xml:lang="de">Betrieb (fachliche Einheit)</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Kind-of-activity unit</skos:prefLabel>
+    <skos:definition xml:lang="de">Teil eines Unternehmens, der eine einzige Art von Tätigkeit ausübt.</skos:definition>
+    <skos:definition xml:lang="en">Part of an enterprise carrying out a single kind of activity.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/bewegung">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>bewegung</skos:notation>
+    <skos:prefLabel xml:lang="de">Bewegungen (z. B. Reisen, Fahrten)</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Movements (e.g. trips, journeys)</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelne Bewegungen von Personen oder Gütern, z. B. Reisen, Fahrten, Wanderungen.</skos:definition>
+    <skos:definition xml:lang="en">Individual movements of persons or goods, e.g. trips, journeys, migrations.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/zaehlsprengel">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>zaehlsprengel</skos:notation>
+    <skos:prefLabel xml:lang="de">Zählsprengel</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Census districts</skos:prefLabel>
+    <skos:definition xml:lang="de">Zählsprengel als kleinräumige räumliche Beobachtungseinheit.</skos:definition>
+    <skos:definition xml:lang="en">Census districts as small-area spatial observation unit.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/transaktion">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>transaktion</skos:notation>
+    <skos:prefLabel xml:lang="de">Transaktionen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Transactions</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelne wirtschaftliche Transaktionen, z. B. Käufe, Zahlungen.</skos:definition>
+    <skos:definition xml:lang="en">Individual economic transactions, e.g. purchases, payments.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/warengruppe">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>warengruppe</skos:notation>
+    <skos:prefLabel xml:lang="de">Warengruppen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Commodity groups</skos:prefLabel>
+    <skos:definition xml:lang="de">Gruppen von Waren als Beobachtungseinheit, z. B. nach Warenverzeichnis.</skos:definition>
+    <skos:definition xml:lang="en">Groups of goods as observation unit, e.g. by commodity classification.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/beschaeftigungsverhaeltnis">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>beschaeftigungsverhaeltnis</skos:notation>
+    <skos:prefLabel xml:lang="de">Beschäftigungsverhältnis</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Employment relationship</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelnes Arbeits- oder Dienstverhältnis einer Person bei einem Arbeitgeber.</skos:definition>
+    <skos:definition xml:lang="en">Single employment relationship of a person with an employer.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/gemeinde">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>gemeinde</skos:notation>
+    <skos:prefLabel xml:lang="de">Gemeinden</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Municipalities</skos:prefLabel>
+    <skos:definition xml:lang="de">Gemeinden als räumliche Beobachtungseinheit.</skos:definition>
+    <skos:definition xml:lang="en">Municipalities as spatial observation unit.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/haushalt">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>haushalt</skos:notation>
+    <skos:prefLabel xml:lang="de">Haushalte</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Households</skos:prefLabel>
+    <skos:definition xml:lang="de">Privathaushalt: Personen, die zusammen wohnen und wirtschaften.</skos:definition>
+    <skos:definition xml:lang="en">Private household: persons living and housekeeping together.</skos:definition>
+    <skos:closeMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/ea4be67"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/fahrzeug">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>fahrzeug</skos:notation>
+    <skos:prefLabel xml:lang="de">Fahrzeug</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Vehicle</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelnes Fahrzeug, z. B. zugelassenes Kraftfahrzeug.</skos:definition>
+    <skos:definition xml:lang="en">Single vehicle, e.g. a registered motor vehicle.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/politischer-bezirk">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>politischer-bezirk</skos:notation>
+    <skos:prefLabel xml:lang="de">Politische Bezirke</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Political districts</skos:prefLabel>
+    <skos:definition xml:lang="de">Politische Bezirke (und Statutarstädte) als räumliche Beobachtungseinheit.</skos:definition>
+    <skos:definition xml:lang="en">Political districts (and statutory cities) as spatial observation unit.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/agrarstatistische-einheit">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>agrarstatistische-einheit</skos:notation>
+    <skos:prefLabel xml:lang="de">Agrarstatistische Einheiten</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Agricultural statistical units</skos:prefLabel>
+    <skos:definition xml:lang="de">Land- und forstwirtschaftliche Betriebe und andere Einheiten der Agrarstatistik.</skos:definition>
+    <skos:definition xml:lang="en">Agricultural and forestry holdings and other units of agricultural statistics.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/produkt">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>produkt</skos:notation>
+    <skos:prefLabel xml:lang="de">Produkte</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Products</skos:prefLabel>
+    <skos:definition xml:lang="de">Produkte (Güter oder Leistungen) als Beobachtungseinheit.</skos:definition>
+    <skos:definition xml:lang="en">Products (goods or services) as observation unit.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/wohnung">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>wohnung</skos:notation>
+    <skos:prefLabel xml:lang="de">Wohnungen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Dwellings</skos:prefLabel>
+    <skos:definition xml:lang="de">Einzelne Wohnung.</skos:definition>
+    <skos:definition xml:lang="en">Single dwelling.</skos:definition>
+    <skos:closeMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4358d21"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/statistisches-unternehmen">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>statistisches-unternehmen</skos:notation>
+    <skos:prefLabel xml:lang="de">Statistische Unternehmen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Statistical enterprises</skos:prefLabel>
+    <skos:definition xml:lang="de">Unternehmen im Sinn der statistischen Einheiten-Verordnung, kann mehrere rechtliche Einheiten umfassen.</skos:definition>
+    <skos:definition xml:lang="en">Enterprise as statistical unit; may comprise several legal units.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"/>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/beobachtungseinheit/branche">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/beobachtungseinheit/"/>
+    <skos:notation>branche</skos:notation>
+    <skos:prefLabel xml:lang="de">Branchen</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Industries</skos:prefLabel>
+    <skos:definition xml:lang="de">Wirtschaftszweige als Beobachtungseinheit, z. B. nach ÖNACE.</skos:definition>
+    <skos:definition xml:lang="en">Branches of economic activity as observation unit, e.g. by NACE.</skos:definition>
+    <skos:broadMatch rdf:resource="http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"/>
+  </skos:Concept>
+</rdf:RDF>

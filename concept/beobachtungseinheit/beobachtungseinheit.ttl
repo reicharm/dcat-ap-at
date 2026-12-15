@@ -1,0 +1,280 @@
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix be:      <http://dcat-ap.at/concept/beobachtungseinheit/> .
+@prefix ddiau:   <http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/> .
+
+# Vokabular "Beobachtungseinheit" für die Eigenschaft "Einheit" des Datensatzes
+# (DZG-Metadatenmodell, Klasse Datensatz): Was wird beobachtet bzw. gezählt?
+# Verwendung: Datensatz stat:statUnit be:… (mehrfach möglich).
+# Bei be:andere wird die Einheit in dcatat:statUnitDescription beschrieben.
+# Abbildung auf das DDI Controlled Vocabulary AnalysisUnit 1.0 über
+# skos:closeMatch bzw. skos:broadMatch (das DDI-Konzept ist allgemeiner).
+
+be:
+    a skos:ConceptScheme ;
+    dcterms:title "Beobachtungseinheit"@de , "Unit of observation"@en ;
+    skos:prefLabel "Beobachtungseinheit"@de , "Unit of observation"@en ;
+    dcterms:description "Einheiten, die in einem Datensatz beobachtet bzw. gezählt werden (Eigenschaft „Einheit“ des Datensatzes). Teil des DZG-Metadatenmodells (Klasse Datensatz)."@de ,
+        "Units that are observed or counted in a dataset (property \"unit\" of the dataset). Part of the DZG metadata model (class Dataset)."@en ;
+    dcterms:created "2026-12-15"^^xsd:date ;
+    owl:versionInfo "0.1" ;
+    skos:hasTopConcept be:agrarstatistische-einheit ,
+        be:arbeitsstaette ,
+        be:beschaeftigungsverhaeltnis ,
+        be:betrieb ,
+        be:bewegung ,
+        be:branche ,
+        be:dienstleistung ,
+        be:episode ,
+        be:fahrzeug ,
+        be:familie ,
+        be:gebaeude ,
+        be:gemeinde ,
+        be:grundstueck ,
+        be:haushalt ,
+        be:kontoposition ,
+        be:krebserkrankung ,
+        be:lenkberechtigung ,
+        be:person ,
+        be:produktion ,
+        be:politischer-bezirk ,
+        be:produkt ,
+        be:raster ,
+        be:statistisches-unternehmen ,
+        be:studium ,
+        be:transaktion ,
+        be:unternehmen ,
+        be:unternehmensgruppe ,
+        be:waren-und-produkte ,
+        be:warengruppe ,
+        be:wohnung ,
+        be:zaehlsprengel ,
+        be:andere .
+
+be:agrarstatistische-einheit
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "agrarstatistische-einheit" ;
+    skos:prefLabel "Agrarstatistische Einheiten"@de , "Agricultural statistical units"@en ;
+    skos:definition "Land- und forstwirtschaftliche Betriebe und andere Einheiten der Agrarstatistik."@de , "Agricultural and forestry holdings and other units of agricultural statistics."@en ;
+    skos:broadMatch ddiau:d6b2587 .
+
+be:arbeitsstaette
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "arbeitsstaette" ;
+    skos:prefLabel "Arbeitsstätte / Standort"@de , "Local unit / site"@en ;
+    skos:definition "Örtlich abgegrenzte Einheit eines Unternehmens, an der eine Tätigkeit ausgeübt wird."@de , "Geographically separate part of an enterprise where an activity is carried out."@en ;
+    skos:broadMatch ddiau:d6b2587 .
+
+be:beschaeftigungsverhaeltnis
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "beschaeftigungsverhaeltnis" ;
+    skos:prefLabel "Beschäftigungsverhältnis"@de , "Employment relationship"@en ;
+    skos:definition "Einzelnes Arbeits- oder Dienstverhältnis einer Person bei einem Arbeitgeber."@de , "Single employment relationship of a person with an employer."@en ;
+    skos:broadMatch ddiau:44604e9 .
+
+be:betrieb
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "betrieb" ;
+    skos:prefLabel "Betrieb (fachliche Einheit)"@de , "Kind-of-activity unit"@en ;
+    skos:definition "Teil eines Unternehmens, der eine einzige Art von Tätigkeit ausübt."@de , "Part of an enterprise carrying out a single kind of activity."@en ;
+    skos:broadMatch ddiau:d6b2587 .
+
+be:bewegung
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "bewegung" ;
+    skos:prefLabel "Bewegungen (z. B. Reisen, Fahrten)"@de , "Movements (e.g. trips, journeys)"@en ;
+    skos:definition "Einzelne Bewegungen von Personen oder Gütern, z. B. Reisen, Fahrten, Wanderungen."@de , "Individual movements of persons or goods, e.g. trips, journeys, migrations."@en ;
+    skos:broadMatch ddiau:44604e9 .
+
+be:branche
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "branche" ;
+    skos:prefLabel "Branchen"@de , "Industries"@en ;
+    skos:definition "Wirtschaftszweige als Beobachtungseinheit, z. B. nach ÖNACE."@de , "Branches of economic activity as observation unit, e.g. by NACE."@en ;
+    skos:broadMatch ddiau:6311ae1 .
+
+be:dienstleistung
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "dienstleistung" ;
+    skos:prefLabel "Dienstleistungen"@de , "Services"@en ;
+    skos:definition "Erbrachte Dienstleistungen als Beobachtungseinheit."@de , "Services provided, as observation unit."@en ;
+    skos:broadMatch ddiau:6311ae1 .
+
+be:episode
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "episode" ;
+    skos:prefLabel "Episoden"@de , "Episodes"@en ;
+    skos:definition "Zeitlich abgegrenzte Abschnitte, z. B. Erwerbs-, Krankheits- oder Aufenthaltsepisoden."@de , "Time-delimited spells, e.g. employment, illness or stay episodes."@en ;
+    skos:broadMatch ddiau:44604e9 .
+
+be:fahrzeug
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "fahrzeug" ;
+    skos:prefLabel "Fahrzeug"@de , "Vehicle"@en ;
+    skos:definition "Einzelnes Fahrzeug, z. B. zugelassenes Kraftfahrzeug."@de , "Single vehicle, e.g. a registered motor vehicle."@en ;
+    skos:broadMatch ddiau:4970317 .
+
+be:familie
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "familie" ;
+    skos:prefLabel "Familie"@de , "Family"@en ;
+    skos:definition "Familie im statistischen Sinn (Paar mit oder ohne Kinder, Elternteil mit Kindern)."@de , "Family in the statistical sense (couple with or without children, lone parent with children)."@en ;
+    skos:closeMatch ddiau:cefc4f7 .
+
+be:gebaeude
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "gebaeude" ;
+    skos:prefLabel "Gebäude"@de , "Building"@en ;
+    skos:definition "Einzelnes Gebäude."@de , "Single building."@en ;
+    skos:broadMatch ddiau:4970317 .
+
+be:gemeinde
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "gemeinde" ;
+    skos:prefLabel "Gemeinden"@de , "Municipalities"@en ;
+    skos:definition "Gemeinden als räumliche Beobachtungseinheit."@de , "Municipalities as spatial observation unit."@en ;
+    skos:broadMatch ddiau:435eb71 .
+
+be:grundstueck
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "grundstueck" ;
+    skos:prefLabel "Grundstücke"@de , "Land parcels"@en ;
+    skos:definition "Grundstücke laut Grundstücksverzeichnis bzw. Kataster."@de , "Land parcels according to the land register or cadastre."@en ;
+    skos:broadMatch ddiau:4970317 .
+
+be:haushalt
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "haushalt" ;
+    skos:prefLabel "Haushalte"@de , "Households"@en ;
+    skos:definition "Privathaushalt: Personen, die zusammen wohnen und wirtschaften."@de , "Private household: persons living and housekeeping together."@en ;
+    skos:closeMatch ddiau:ea4be67 .
+
+be:kontoposition
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "kontoposition" ;
+    skos:prefLabel "Kontopositionen"@de , "Account items"@en ;
+    skos:definition "Positionen eines Rechnungswesens, z. B. der Volkswirtschaftlichen Gesamtrechnung oder öffentlicher Haushalte."@de , "Items of an accounting system, e.g. national accounts or public budgets."@en ;
+    skos:broadMatch ddiau:6311ae1 .
+
+be:krebserkrankung
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "krebserkrankung" ;
+    skos:prefLabel "Krebserkrankungen"@de , "Cancer cases"@en ;
+    skos:definition "Einzelne gemeldete Krebserkrankung (Neuerkrankung)."@de , "Single reported cancer case (new diagnosis)."@en ;
+    skos:broadMatch ddiau:44604e9 .
+
+be:lenkberechtigung
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "lenkberechtigung" ;
+    skos:prefLabel "Lenkberechtigung"@de , "Driving licence"@en ;
+    skos:definition "Einzelne Lenkberechtigung (Führerschein) einer Person."@de , "Single driving licence of a person."@en ;
+    skos:broadMatch ddiau:4970317 .
+
+be:person
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "person" ;
+    skos:prefLabel "Personen"@de , "Persons"@en ;
+    skos:definition "Einzelne Person, unabhängig von demografischen Merkmalen, beruflichem, sozialem oder rechtlichem Status."@de , "Individual person, irrespective of demographic characteristics, professional, social or legal status."@en ;
+    skos:closeMatch ddiau:2dd4472 .
+
+be:produktion
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "produktion" ;
+    skos:prefLabel "Pflanzliche bzw. tierische Produktion"@de , "Crop or animal production"@en ;
+    skos:definition "Erzeugung pflanzlicher oder tierischer Produkte als Beobachtungseinheit."@de , "Production of crops or animal products as observation unit."@en ;
+    skos:broadMatch ddiau:44604e9 .
+
+be:politischer-bezirk
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "politischer-bezirk" ;
+    skos:prefLabel "Politische Bezirke"@de , "Political districts"@en ;
+    skos:definition "Politische Bezirke (und Statutarstädte) als räumliche Beobachtungseinheit."@de , "Political districts (and statutory cities) as spatial observation unit."@en ;
+    skos:broadMatch ddiau:435eb71 .
+
+be:produkt
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "produkt" ;
+    skos:prefLabel "Produkte"@de , "Products"@en ;
+    skos:definition "Produkte (Güter oder Leistungen) als Beobachtungseinheit."@de , "Products (goods or services) as observation unit."@en ;
+    skos:broadMatch ddiau:4970317 .
+
+be:raster
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "raster" ;
+    skos:prefLabel "Raster"@de , "Grid cells"@en ;
+    skos:definition "Rasterzellen eines regionalstatistischen Rasters."@de , "Cells of a statistical grid."@en ;
+    skos:broadMatch ddiau:435eb71 .
+
+be:statistisches-unternehmen
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "statistisches-unternehmen" ;
+    skos:prefLabel "Statistische Unternehmen"@de , "Statistical enterprises"@en ;
+    skos:definition "Unternehmen im Sinn der statistischen Einheiten-Verordnung, kann mehrere rechtliche Einheiten umfassen."@de , "Enterprise as statistical unit; may comprise several legal units."@en ;
+    skos:broadMatch ddiau:d6b2587 .
+
+be:studium
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "studium" ;
+    skos:prefLabel "Studium"@de , "Study programme enrolment"@en ;
+    skos:definition "Einzelnes Studium einer Person an einer Hochschule."@de , "Single study programme enrolment of a person at a higher education institution."@en ;
+    skos:broadMatch ddiau:44604e9 .
+
+be:transaktion
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "transaktion" ;
+    skos:prefLabel "Transaktionen"@de , "Transactions"@en ;
+    skos:definition "Einzelne wirtschaftliche Transaktionen, z. B. Käufe, Zahlungen."@de , "Individual economic transactions, e.g. purchases, payments."@en ;
+    skos:broadMatch ddiau:44604e9 .
+
+be:unternehmen
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "unternehmen" ;
+    skos:prefLabel "Unternehmen / Rechtliche Einheit"@de , "Enterprise / legal unit"@en ;
+    skos:definition "Unternehmen als rechtliche Einheit (juristische oder natürliche Person mit wirtschaftlicher Tätigkeit)."@de , "Enterprise as legal unit (legal or natural person carrying out an economic activity)."@en ;
+    skos:broadMatch ddiau:d6b2587 .
+
+be:unternehmensgruppe
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "unternehmensgruppe" ;
+    skos:prefLabel "Unternehmensgruppe"@de , "Enterprise group"@en ;
+    skos:definition "Verbund rechtlich verbundener Unternehmen unter gemeinsamer Kontrolle."@de , "Association of enterprises bound by legal or financial links under common control."@en ;
+    skos:broadMatch ddiau:d6b2587 .
+
+be:waren-und-produkte
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "waren-und-produkte" ;
+    skos:prefLabel "Waren und Produkte"@de , "Goods and products"@en ;
+    skos:definition "Waren und Produkte, z. B. im Außenhandel."@de , "Goods and products, e.g. in external trade."@en ;
+    skos:broadMatch ddiau:4970317 .
+
+be:warengruppe
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "warengruppe" ;
+    skos:prefLabel "Warengruppen"@de , "Commodity groups"@en ;
+    skos:definition "Gruppen von Waren als Beobachtungseinheit, z. B. nach Warenverzeichnis."@de , "Groups of goods as observation unit, e.g. by commodity classification."@en ;
+    skos:broadMatch ddiau:6311ae1 .
+
+be:wohnung
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "wohnung" ;
+    skos:prefLabel "Wohnungen"@de , "Dwellings"@en ;
+    skos:definition "Einzelne Wohnung."@de , "Single dwelling."@en ;
+    skos:closeMatch ddiau:4358d21 .
+
+be:zaehlsprengel
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "zaehlsprengel" ;
+    skos:prefLabel "Zählsprengel"@de , "Census districts"@en ;
+    skos:definition "Zählsprengel als kleinräumige räumliche Beobachtungseinheit."@de , "Census districts as small-area spatial observation unit."@en ;
+    skos:broadMatch ddiau:435eb71 .
+
+be:andere
+    a skos:Concept ; skos:inScheme be: ; skos:topConceptOf be: ;
+    skos:notation "andere" ;
+    skos:prefLabel "andere"@de , "other"@en ;
+    skos:definition "Eine Beobachtungseinheit, die keinem anderen Konzept dieses Vokabulars entspricht."@de , "An observation unit not covered by any other concept of this vocabulary."@en ;
+    skos:scopeNote "Die Einheit wird in dcatat:statUnitDescription am Datensatz beschrieben."@de ,
+        "The unit is described in dcatat:statUnitDescription on the dataset."@en ;
+    skos:closeMatch ddiau:6311ae1 .

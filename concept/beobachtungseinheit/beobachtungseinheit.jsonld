@@ -1,0 +1,1629 @@
+[
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/familie",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/cefc4f7"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Familie im statistischen Sinn (Paar mit oder ohne Kinder, Elternteil mit Kindern)."
+      },
+      {
+        "@language": "en",
+        "@value": "Family in the statistical sense (couple with or without children, lone parent with children)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "familie"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Familie"
+      },
+      {
+        "@language": "en",
+        "@value": "Family"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/zaehlsprengel",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Zählsprengel als kleinräumige räumliche Beobachtungseinheit."
+      },
+      {
+        "@language": "en",
+        "@value": "Census districts as small-area spatial observation unit."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "zaehlsprengel"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Zählsprengel"
+      },
+      {
+        "@language": "en",
+        "@value": "Census districts"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/produktion",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Erzeugung pflanzlicher oder tierischer Produkte als Beobachtungseinheit."
+      },
+      {
+        "@language": "en",
+        "@value": "Production of crops or animal products as observation unit."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "produktion"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Pflanzliche bzw. tierische Produktion"
+      },
+      {
+        "@language": "en",
+        "@value": "Crop or animal production"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/raster",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Rasterzellen eines regionalstatistischen Rasters."
+      },
+      {
+        "@language": "en",
+        "@value": "Cells of a statistical grid."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "raster"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Raster"
+      },
+      {
+        "@language": "en",
+        "@value": "Grid cells"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/transaktion",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelne wirtschaftliche Transaktionen, z. B. Käufe, Zahlungen."
+      },
+      {
+        "@language": "en",
+        "@value": "Individual economic transactions, e.g. purchases, payments."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "transaktion"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Transaktionen"
+      },
+      {
+        "@language": "en",
+        "@value": "Transactions"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/kontoposition",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Positionen eines Rechnungswesens, z. B. der Volkswirtschaftlichen Gesamtrechnung oder öffentlicher Haushalte."
+      },
+      {
+        "@language": "en",
+        "@value": "Items of an accounting system, e.g. national accounts or public budgets."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "kontoposition"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Kontopositionen"
+      },
+      {
+        "@language": "en",
+        "@value": "Account items"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/bewegung",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelne Bewegungen von Personen oder Gütern, z. B. Reisen, Fahrten, Wanderungen."
+      },
+      {
+        "@language": "en",
+        "@value": "Individual movements of persons or goods, e.g. trips, journeys, migrations."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "bewegung"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Bewegungen (z. B. Reisen, Fahrten)"
+      },
+      {
+        "@language": "en",
+        "@value": "Movements (e.g. trips, journeys)"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/andere",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Eine Beobachtungseinheit, die keinem anderen Konzept dieses Vokabulars entspricht."
+      },
+      {
+        "@language": "en",
+        "@value": "An observation unit not covered by any other concept of this vocabulary."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "andere"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "andere"
+      },
+      {
+        "@language": "en",
+        "@value": "other"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#scopeNote": [
+      {
+        "@language": "de",
+        "@value": "Die Einheit wird in dcatat:statUnitDescription am Datensatz beschrieben."
+      },
+      {
+        "@language": "en",
+        "@value": "The unit is described in dcatat:statUnitDescription on the dataset."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/grundstueck",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Grundstücke laut Grundstücksverzeichnis bzw. Kataster."
+      },
+      {
+        "@language": "en",
+        "@value": "Land parcels according to the land register or cadastre."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "grundstueck"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Grundstücke"
+      },
+      {
+        "@language": "en",
+        "@value": "Land parcels"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/person",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/2dd4472"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelne Person, unabhängig von demografischen Merkmalen, beruflichem, sozialem oder rechtlichem Status."
+      },
+      {
+        "@language": "en",
+        "@value": "Individual person, irrespective of demographic characteristics, professional, social or legal status."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "person"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Personen"
+      },
+      {
+        "@language": "en",
+        "@value": "Persons"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/fahrzeug",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelnes Fahrzeug, z. B. zugelassenes Kraftfahrzeug."
+      },
+      {
+        "@language": "en",
+        "@value": "Single vehicle, e.g. a registered motor vehicle."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "fahrzeug"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Fahrzeug"
+      },
+      {
+        "@language": "en",
+        "@value": "Vehicle"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/unternehmen",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Unternehmen als rechtliche Einheit (juristische oder natürliche Person mit wirtschaftlicher Tätigkeit)."
+      },
+      {
+        "@language": "en",
+        "@value": "Enterprise as legal unit (legal or natural person carrying out an economic activity)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "unternehmen"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Unternehmen / Rechtliche Einheit"
+      },
+      {
+        "@language": "en",
+        "@value": "Enterprise / legal unit"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/gemeinde",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Gemeinden als räumliche Beobachtungseinheit."
+      },
+      {
+        "@language": "en",
+        "@value": "Municipalities as spatial observation unit."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "gemeinde"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Gemeinden"
+      },
+      {
+        "@language": "en",
+        "@value": "Municipalities"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/dienstleistung",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Erbrachte Dienstleistungen als Beobachtungseinheit."
+      },
+      {
+        "@language": "en",
+        "@value": "Services provided, as observation unit."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "dienstleistung"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Dienstleistungen"
+      },
+      {
+        "@language": "en",
+        "@value": "Services"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/politischer-bezirk",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/435eb71"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Politische Bezirke (und Statutarstädte) als räumliche Beobachtungseinheit."
+      },
+      {
+        "@language": "en",
+        "@value": "Political districts (and statutory cities) as spatial observation unit."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "politischer-bezirk"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Politische Bezirke"
+      },
+      {
+        "@language": "en",
+        "@value": "Political districts"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/beschaeftigungsverhaeltnis",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelnes Arbeits- oder Dienstverhältnis einer Person bei einem Arbeitgeber."
+      },
+      {
+        "@language": "en",
+        "@value": "Single employment relationship of a person with an employer."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "beschaeftigungsverhaeltnis"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Beschäftigungsverhältnis"
+      },
+      {
+        "@language": "en",
+        "@value": "Employment relationship"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/haushalt",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/ea4be67"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Privathaushalt: Personen, die zusammen wohnen und wirtschaften."
+      },
+      {
+        "@language": "en",
+        "@value": "Private household: persons living and housekeeping together."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "haushalt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Haushalte"
+      },
+      {
+        "@language": "en",
+        "@value": "Households"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/agrarstatistische-einheit",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Land- und forstwirtschaftliche Betriebe und andere Einheiten der Agrarstatistik."
+      },
+      {
+        "@language": "en",
+        "@value": "Agricultural and forestry holdings and other units of agricultural statistics."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "agrarstatistische-einheit"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Agrarstatistische Einheiten"
+      },
+      {
+        "@language": "en",
+        "@value": "Agricultural statistical units"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/branche",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Wirtschaftszweige als Beobachtungseinheit, z. B. nach ÖNACE."
+      },
+      {
+        "@language": "en",
+        "@value": "Branches of economic activity as observation unit, e.g. by NACE."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "branche"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Branchen"
+      },
+      {
+        "@language": "en",
+        "@value": "Industries"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/betrieb",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Teil eines Unternehmens, der eine einzige Art von Tätigkeit ausübt."
+      },
+      {
+        "@language": "en",
+        "@value": "Part of an enterprise carrying out a single kind of activity."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "betrieb"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Betrieb (fachliche Einheit)"
+      },
+      {
+        "@language": "en",
+        "@value": "Kind-of-activity unit"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/statistisches-unternehmen",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Unternehmen im Sinn der statistischen Einheiten-Verordnung, kann mehrere rechtliche Einheiten umfassen."
+      },
+      {
+        "@language": "en",
+        "@value": "Enterprise as statistical unit; may comprise several legal units."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "statistisches-unternehmen"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Statistische Unternehmen"
+      },
+      {
+        "@language": "en",
+        "@value": "Statistical enterprises"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/krebserkrankung",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelne gemeldete Krebserkrankung (Neuerkrankung)."
+      },
+      {
+        "@language": "en",
+        "@value": "Single reported cancer case (new diagnosis)."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "krebserkrankung"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Krebserkrankungen"
+      },
+      {
+        "@language": "en",
+        "@value": "Cancer cases"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/gebaeude",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelnes Gebäude."
+      },
+      {
+        "@language": "en",
+        "@value": "Single building."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "gebaeude"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Gebäude"
+      },
+      {
+        "@language": "en",
+        "@value": "Building"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/produkt",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Produkte (Güter oder Leistungen) als Beobachtungseinheit."
+      },
+      {
+        "@language": "en",
+        "@value": "Products (goods or services) as observation unit."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "produkt"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Produkte"
+      },
+      {
+        "@language": "en",
+        "@value": "Products"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/studium",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelnes Studium einer Person an einer Hochschule."
+      },
+      {
+        "@language": "en",
+        "@value": "Single study programme enrolment of a person at a higher education institution."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "studium"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Studium"
+      },
+      {
+        "@language": "en",
+        "@value": "Study programme enrolment"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/wohnung",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#closeMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4358d21"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelne Wohnung."
+      },
+      {
+        "@language": "en",
+        "@value": "Single dwelling."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "wohnung"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Wohnungen"
+      },
+      {
+        "@language": "en",
+        "@value": "Dwellings"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/episode",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/44604e9"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Zeitlich abgegrenzte Abschnitte, z. B. Erwerbs-, Krankheits- oder Aufenthaltsepisoden."
+      },
+      {
+        "@language": "en",
+        "@value": "Time-delimited spells, e.g. employment, illness or stay episodes."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "episode"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Episoden"
+      },
+      {
+        "@language": "en",
+        "@value": "Episodes"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/lenkberechtigung",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Einzelne Lenkberechtigung (Führerschein) einer Person."
+      },
+      {
+        "@language": "en",
+        "@value": "Single driving licence of a person."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "lenkberechtigung"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Lenkberechtigung"
+      },
+      {
+        "@language": "en",
+        "@value": "Driving licence"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/warengruppe",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/6311ae1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Gruppen von Waren als Beobachtungseinheit, z. B. nach Warenverzeichnis."
+      },
+      {
+        "@language": "en",
+        "@value": "Groups of goods as observation unit, e.g. by commodity classification."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "warengruppe"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Warengruppen"
+      },
+      {
+        "@language": "en",
+        "@value": "Commodity groups"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#ConceptScheme"
+    ],
+    "http://purl.org/dc/terms/created": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2026-12-15"
+      }
+    ],
+    "http://purl.org/dc/terms/description": [
+      {
+        "@language": "de",
+        "@value": "Einheiten, die in einem Datensatz beobachtet bzw. gezählt werden (Eigenschaft „Einheit“ des Datensatzes). Teil des DZG-Metadatenmodells (Klasse Datensatz)."
+      },
+      {
+        "@language": "en",
+        "@value": "Units that are observed or counted in a dataset (property \"unit\" of the dataset). Part of the DZG metadata model (class Dataset)."
+      }
+    ],
+    "http://purl.org/dc/terms/title": [
+      {
+        "@language": "de",
+        "@value": "Beobachtungseinheit"
+      },
+      {
+        "@language": "en",
+        "@value": "Unit of observation"
+      }
+    ],
+    "http://www.w3.org/2002/07/owl#versionInfo": [
+      {
+        "@value": "0.1"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#hasTopConcept": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/agrarstatistische-einheit"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/arbeitsstaette"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/beschaeftigungsverhaeltnis"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/betrieb"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/bewegung"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/branche"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/dienstleistung"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/episode"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/fahrzeug"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/familie"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/gebaeude"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/gemeinde"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/grundstueck"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/haushalt"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/kontoposition"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/krebserkrankung"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/lenkberechtigung"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/person"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/produktion"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/politischer-bezirk"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/produkt"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/raster"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/statistisches-unternehmen"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/studium"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/transaktion"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/unternehmen"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/unternehmensgruppe"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/waren-und-produkte"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/warengruppe"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/wohnung"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/zaehlsprengel"
+      },
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/andere"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Beobachtungseinheit"
+      },
+      {
+        "@language": "en",
+        "@value": "Unit of observation"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/waren-und-produkte",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/4970317"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Waren und Produkte, z. B. im Außenhandel."
+      },
+      {
+        "@language": "en",
+        "@value": "Goods and products, e.g. in external trade."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "waren-und-produkte"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Waren und Produkte"
+      },
+      {
+        "@language": "en",
+        "@value": "Goods and products"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/unternehmensgruppe",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Verbund rechtlich verbundener Unternehmen unter gemeinsamer Kontrolle."
+      },
+      {
+        "@language": "en",
+        "@value": "Association of enterprises bound by legal or financial links under common control."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "unternehmensgruppe"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Unternehmensgruppe"
+      },
+      {
+        "@language": "en",
+        "@value": "Enterprise group"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  },
+  {
+    "@id": "http://dcat-ap.at/concept/beobachtungseinheit/arbeitsstaette",
+    "@type": [
+      "http://www.w3.org/2004/02/skos/core#Concept"
+    ],
+    "http://www.w3.org/2004/02/skos/core#broadMatch": [
+      {
+        "@id": "http://rdf-vocabulary.ddialliance.org/cv/AnalysisUnit/1.0.0/d6b2587"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#definition": [
+      {
+        "@language": "de",
+        "@value": "Örtlich abgegrenzte Einheit eines Unternehmens, an der eine Tätigkeit ausgeübt wird."
+      },
+      {
+        "@language": "en",
+        "@value": "Geographically separate part of an enterprise where an activity is carried out."
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#inScheme": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#notation": [
+      {
+        "@value": "arbeitsstaette"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#prefLabel": [
+      {
+        "@language": "de",
+        "@value": "Arbeitsstätte / Standort"
+      },
+      {
+        "@language": "en",
+        "@value": "Local unit / site"
+      }
+    ],
+    "http://www.w3.org/2004/02/skos/core#topConceptOf": [
+      {
+        "@id": "http://dcat-ap.at/concept/beobachtungseinheit/"
+      }
+    ]
+  }
+]
