@@ -8,6 +8,8 @@
 # Verwendung: Merkmal (dcatat:Variable) dcterms:type mt:… .
 # Die Typisierung ist auf Mikrodatensätze zugeschnitten. Die Rolle nach StatDCAT-AP
 # (s1n:dimension, s1n:measure, s1n:attribute) steht je Konzept in skos:note.
+# 0.2 (2026-12-22): Maßzahl und Gliederungsmerkmal für aggregierte Daten
+# (Fachbereich 18.12.2026, Unterauswahl des inhaltlichen Merkmalstyps).
 
 mt:
     a skos:ConceptScheme ;
@@ -16,8 +18,9 @@ mt:
     dcterms:description "Typen von Merkmalen (Variablen) eines Datensatzes. Inhaltliche Merkmale sind erhobene und abgeleitete Merkmale; nicht inhaltliche Merkmale sind technische Variablen, Schlüsselvariablen, Flagvariablen und andere. Teil des DZG-Metadatenmodells (Klasse Merkmale)."@de ,
         "Types of variables of a dataset. Substantive variables are collected and derived variables; non-substantive variables are technical, key, flag and other variables. Part of the DZG metadata model (class Variables)."@en ;
     dcterms:created "2026-12-10"^^xsd:date ;
-    owl:versionInfo "0.1" ;
-    skos:hasTopConcept mt:erhoben , mt:abgeleitet , mt:technisch , mt:schluessel , mt:flag , mt:andere .
+    owl:versionInfo "0.2" ;
+    dcterms:modified "2026-12-22"^^xsd:date ;
+    skos:hasTopConcept mt:erhoben , mt:abgeleitet , mt:masszahl , mt:gliederungsmerkmal , mt:technisch , mt:schluessel , mt:flag , mt:andere .
 
 mt:erhoben
     a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
@@ -34,6 +37,24 @@ mt:abgeleitet
     skos:definition "Inhaltliches Merkmal, das aus erhobenen Merkmalen berechnet oder abgeleitet wurde, z. B. „Ausgaben pro Tag“ aus „Gesamtausgaben“ und „Reisedauer“."@de ,
         "Substantive variable computed or derived from collected variables."@en ;
     skos:note "StatDCAT-AP: s1n:measure"@de , "StatDCAT-AP: s1n:measure"@en .
+
+mt:masszahl
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "masszahl" ;
+    skos:prefLabel "Maßzahl"@de , "measure"@en ;
+    skos:definition "Inhaltliches Merkmal aggregierter Daten, das den beobachteten Wert enthält, z. B. Anzahl, Summe, Anteil."@de ,
+        "Substantive variable of aggregated data holding the observed value, e.g. count, sum, share."@en ;
+    skos:scopeNote "Für aggregierte Daten (Tabellen)."@de , "For aggregated data (tables)."@en ;
+    skos:note "StatDCAT-AP: s1n:measure"@de , "StatDCAT-AP: s1n:measure"@en .
+
+mt:gliederungsmerkmal
+    a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;
+    skos:notation "gliederungsmerkmal" ;
+    skos:prefLabel "Gliederungsmerkmal"@de , "dimension"@en ;
+    skos:definition "Merkmal aggregierter Daten, nach dem die Maßzahlen gegliedert sind, z. B. Gemeinde, Jahr, Altersgruppe."@de ,
+        "Variable of aggregated data by which the measures are broken down, e.g. municipality, year, age group."@en ;
+    skos:scopeNote "Für aggregierte Daten (Tabellen)."@de , "For aggregated data (tables)."@en ;
+    skos:note "StatDCAT-AP: s1n:dimension"@de , "StatDCAT-AP: s1n:dimension"@en .
 
 mt:technisch
     a skos:Concept ; skos:inScheme mt: ; skos:topConceptOf mt: ;

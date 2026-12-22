@@ -18,12 +18,14 @@
 </head>
 <body>
 <h1>Inhaltlicher Merkmalstyp</h1>
-<p class="meta">Konzeptschema <code>http://dcat-ap.at/concept/merkmalstyp/</code> · Version 0.1 · erstellt 2026-12-10</p>
+<p class="meta">Konzeptschema <code>http://dcat-ap.at/concept/merkmalstyp/</code> · Version 0.2 · erstellt 2026-12-10</p>
 <p>Typen von Merkmalen (Variablen) eines Datensatzes. Inhaltliche Merkmale sind erhobene und abgeleitete Merkmale; nicht inhaltliche Merkmale sind technische Variablen, Schlüsselvariablen, Flagvariablen und andere. Teil des DZG-Metadatenmodells (Klasse Merkmale).</p>
 <p>Download: <a href="merkmalstyp.ttl">Turtle</a> · <a href="merkmalstyp.jsonld">JSON-LD</a> · <a href="merkmalstyp.rdf">RDF/XML</a></p>
 <table><thead><tr><th>URI</th><th>Bezeichnung</th><th>Definition</th></tr></thead><tbody>
 <tr id="erhoben"><td><code>http://dcat-ap.at/concept/merkmalstyp/erhoben</code></td><td>erhobenes Merkmal<br><span class="meta">collected variable</span></td><td>Inhaltliches Merkmal, das aus einer Primärerhebung oder aus einer Sekundärdatenquelle stammt.</td></tr>
 <tr id="abgeleitet"><td><code>http://dcat-ap.at/concept/merkmalstyp/abgeleitet</code></td><td>abgeleitetes Merkmal<br><span class="meta">derived variable</span></td><td>Inhaltliches Merkmal, das aus erhobenen Merkmalen berechnet oder abgeleitet wurde, z. B. „Ausgaben pro Tag“ aus „Gesamtausgaben“ und „Reisedauer“.</td></tr>
+<tr id="masszahl"><td><code>http://dcat-ap.at/concept/merkmalstyp/masszahl</code></td><td>Maßzahl<br><span class="meta">measure</span></td><td>Inhaltliches Merkmal aggregierter Daten, das den beobachteten Wert enthält, z. B. Anzahl, Summe, Anteil.<br><em>Für aggregierte Daten (Tabellen).</em></td></tr>
+<tr id="gliederungsmerkmal"><td><code>http://dcat-ap.at/concept/merkmalstyp/gliederungsmerkmal</code></td><td>Gliederungsmerkmal<br><span class="meta">dimension</span></td><td>Merkmal aggregierter Daten, nach dem die Maßzahlen gegliedert sind, z. B. Gemeinde, Jahr, Altersgruppe.<br><em>Für aggregierte Daten (Tabellen).</em></td></tr>
 <tr id="technisch"><td><code>http://dcat-ap.at/concept/merkmalstyp/technisch</code></td><td>technische Variable<br><span class="meta">technical variable</span></td><td>Nicht inhaltliches Merkmal technischer Natur, z. B. Zeitstempel, Laufnummer, Hochrechnungsgewicht.</td></tr>
 <tr id="schluessel"><td><code>http://dcat-ap.at/concept/merkmalstyp/schluessel</code></td><td>Schlüsselvariable<br><span class="meta">key variable</span></td><td>Nicht inhaltliches Merkmal, das einen Eintrag des Datensatzes identifiziert.</td></tr>
 <tr id="flag"><td><code>http://dcat-ap.at/concept/merkmalstyp/flag</code></td><td>Flagvariable<br><span class="meta">flag variable</span></td><td>Nicht inhaltliches Merkmal mit zusätzlichen Informationen zu einem anderen Merkmal des Datensatzes, z. B. ob es imputiert wurde oder einen Ausreißer darstellt.</td></tr>

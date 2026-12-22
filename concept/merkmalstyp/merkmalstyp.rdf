@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rdf:RDF
   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-  xmlns:owl="http://www.w3.org/2002/07/owl#"
   xmlns:dcterms="http://purl.org/dc/terms/"
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 >
-  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/abgeleitet">
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/schluessel">
     <skos:inScheme>
       <skos:ConceptScheme rdf:about="http://dcat-ap.at/concept/merkmalstyp/">
         <dcterms:title xml:lang="de">Inhaltlicher Merkmalstyp</dcterms:title>
@@ -15,37 +15,18 @@
         <dcterms:description xml:lang="de">Typen von Merkmalen (Variablen) eines Datensatzes. Inhaltliche Merkmale sind erhobene und abgeleitete Merkmale; nicht inhaltliche Merkmale sind technische Variablen, Schlüsselvariablen, Flagvariablen und andere. Teil des DZG-Metadatenmodells (Klasse Merkmale).</dcterms:description>
         <dcterms:description xml:lang="en">Types of variables of a dataset. Substantive variables are collected and derived variables; non-substantive variables are technical, key, flag and other variables. Part of the DZG metadata model (class Variables).</dcterms:description>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-10</dcterms:created>
-        <owl:versionInfo>0.1</owl:versionInfo>
+        <owl:versionInfo>0.2</owl:versionInfo>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-22</dcterms:modified>
         <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/erhoben"/>
         <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/abgeleitet"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/masszahl"/>
+        <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/gliederungsmerkmal"/>
         <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/technisch"/>
         <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/schluessel"/>
         <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/flag"/>
         <skos:hasTopConcept rdf:resource="http://dcat-ap.at/concept/merkmalstyp/andere"/>
       </skos:ConceptScheme>
     </skos:inScheme>
-    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
-    <skos:notation>abgeleitet</skos:notation>
-    <skos:prefLabel xml:lang="de">abgeleitetes Merkmal</skos:prefLabel>
-    <skos:prefLabel xml:lang="en">derived variable</skos:prefLabel>
-    <skos:definition xml:lang="de">Inhaltliches Merkmal, das aus erhobenen Merkmalen berechnet oder abgeleitet wurde, z. B. „Ausgaben pro Tag“ aus „Gesamtausgaben“ und „Reisedauer“.</skos:definition>
-    <skos:definition xml:lang="en">Substantive variable computed or derived from collected variables.</skos:definition>
-    <skos:note xml:lang="de">StatDCAT-AP: s1n:measure</skos:note>
-    <skos:note xml:lang="en">StatDCAT-AP: s1n:measure</skos:note>
-  </skos:Concept>
-  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/flag">
-    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
-    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
-    <skos:notation>flag</skos:notation>
-    <skos:prefLabel xml:lang="de">Flagvariable</skos:prefLabel>
-    <skos:prefLabel xml:lang="en">flag variable</skos:prefLabel>
-    <skos:definition xml:lang="de">Nicht inhaltliches Merkmal mit zusätzlichen Informationen zu einem anderen Merkmal des Datensatzes, z. B. ob es imputiert wurde oder einen Ausreißer darstellt.</skos:definition>
-    <skos:definition xml:lang="en">Non-substantive variable giving additional information on another variable of the dataset, e.g. whether it was imputed or is an outlier.</skos:definition>
-    <skos:note xml:lang="de">StatDCAT-AP: s1n:attribute</skos:note>
-    <skos:note xml:lang="en">StatDCAT-AP: s1n:attribute</skos:note>
-  </skos:Concept>
-  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/schluessel">
-    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
     <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
     <skos:notation>schluessel</skos:notation>
     <skos:prefLabel xml:lang="de">Schlüsselvariable</skos:prefLabel>
@@ -55,14 +36,25 @@
     <skos:note xml:lang="de">StatDCAT-AP: s1n:dimension</skos:note>
     <skos:note xml:lang="en">StatDCAT-AP: s1n:dimension</skos:note>
   </skos:Concept>
-  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/erhoben">
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/technisch">
     <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
     <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
-    <skos:notation>erhoben</skos:notation>
-    <skos:prefLabel xml:lang="de">erhobenes Merkmal</skos:prefLabel>
-    <skos:prefLabel xml:lang="en">collected variable</skos:prefLabel>
-    <skos:definition xml:lang="de">Inhaltliches Merkmal, das aus einer Primärerhebung oder aus einer Sekundärdatenquelle stammt.</skos:definition>
-    <skos:definition xml:lang="en">Substantive variable taken from a primary survey or a secondary data source.</skos:definition>
+    <skos:notation>technisch</skos:notation>
+    <skos:prefLabel xml:lang="de">technische Variable</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">technical variable</skos:prefLabel>
+    <skos:definition xml:lang="de">Nicht inhaltliches Merkmal technischer Natur, z. B. Zeitstempel, Laufnummer, Hochrechnungsgewicht.</skos:definition>
+    <skos:definition xml:lang="en">Non-substantive variable of technical nature, e.g. timestamp, sequence number, weight.</skos:definition>
+    <skos:note xml:lang="de">StatDCAT-AP: s1n:attribute</skos:note>
+    <skos:note xml:lang="en">StatDCAT-AP: s1n:attribute</skos:note>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/abgeleitet">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:notation>abgeleitet</skos:notation>
+    <skos:prefLabel xml:lang="de">abgeleitetes Merkmal</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">derived variable</skos:prefLabel>
+    <skos:definition xml:lang="de">Inhaltliches Merkmal, das aus erhobenen Merkmalen berechnet oder abgeleitet wurde, z. B. „Ausgaben pro Tag“ aus „Gesamtausgaben“ und „Reisedauer“.</skos:definition>
+    <skos:definition xml:lang="en">Substantive variable computed or derived from collected variables.</skos:definition>
     <skos:note xml:lang="de">StatDCAT-AP: s1n:measure</skos:note>
     <skos:note xml:lang="en">StatDCAT-AP: s1n:measure</skos:note>
   </skos:Concept>
@@ -77,15 +69,52 @@
     <skos:note xml:lang="de">StatDCAT-AP: s1n:attribute</skos:note>
     <skos:note xml:lang="en">StatDCAT-AP: s1n:attribute</skos:note>
   </skos:Concept>
-  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/technisch">
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/masszahl">
     <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
     <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
-    <skos:notation>technisch</skos:notation>
-    <skos:prefLabel xml:lang="de">technische Variable</skos:prefLabel>
-    <skos:prefLabel xml:lang="en">technical variable</skos:prefLabel>
-    <skos:definition xml:lang="de">Nicht inhaltliches Merkmal technischer Natur, z. B. Zeitstempel, Laufnummer, Hochrechnungsgewicht.</skos:definition>
-    <skos:definition xml:lang="en">Non-substantive variable of technical nature, e.g. timestamp, sequence number, weight.</skos:definition>
+    <skos:notation>masszahl</skos:notation>
+    <skos:prefLabel xml:lang="de">Maßzahl</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">measure</skos:prefLabel>
+    <skos:definition xml:lang="de">Inhaltliches Merkmal aggregierter Daten, das den beobachteten Wert enthält, z. B. Anzahl, Summe, Anteil.</skos:definition>
+    <skos:definition xml:lang="en">Substantive variable of aggregated data holding the observed value, e.g. count, sum, share.</skos:definition>
+    <skos:scopeNote xml:lang="de">Für aggregierte Daten (Tabellen).</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">For aggregated data (tables).</skos:scopeNote>
+    <skos:note xml:lang="de">StatDCAT-AP: s1n:measure</skos:note>
+    <skos:note xml:lang="en">StatDCAT-AP: s1n:measure</skos:note>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/gliederungsmerkmal">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:notation>gliederungsmerkmal</skos:notation>
+    <skos:prefLabel xml:lang="de">Gliederungsmerkmal</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">dimension</skos:prefLabel>
+    <skos:definition xml:lang="de">Merkmal aggregierter Daten, nach dem die Maßzahlen gegliedert sind, z. B. Gemeinde, Jahr, Altersgruppe.</skos:definition>
+    <skos:definition xml:lang="en">Variable of aggregated data by which the measures are broken down, e.g. municipality, year, age group.</skos:definition>
+    <skos:scopeNote xml:lang="de">Für aggregierte Daten (Tabellen).</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">For aggregated data (tables).</skos:scopeNote>
+    <skos:note xml:lang="de">StatDCAT-AP: s1n:dimension</skos:note>
+    <skos:note xml:lang="en">StatDCAT-AP: s1n:dimension</skos:note>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/flag">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:notation>flag</skos:notation>
+    <skos:prefLabel xml:lang="de">Flagvariable</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">flag variable</skos:prefLabel>
+    <skos:definition xml:lang="de">Nicht inhaltliches Merkmal mit zusätzlichen Informationen zu einem anderen Merkmal des Datensatzes, z. B. ob es imputiert wurde oder einen Ausreißer darstellt.</skos:definition>
+    <skos:definition xml:lang="en">Non-substantive variable giving additional information on another variable of the dataset, e.g. whether it was imputed or is an outlier.</skos:definition>
     <skos:note xml:lang="de">StatDCAT-AP: s1n:attribute</skos:note>
     <skos:note xml:lang="en">StatDCAT-AP: s1n:attribute</skos:note>
+  </skos:Concept>
+  <skos:Concept rdf:about="http://dcat-ap.at/concept/merkmalstyp/erhoben">
+    <skos:inScheme rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:topConceptOf rdf:resource="http://dcat-ap.at/concept/merkmalstyp/"/>
+    <skos:notation>erhoben</skos:notation>
+    <skos:prefLabel xml:lang="de">erhobenes Merkmal</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">collected variable</skos:prefLabel>
+    <skos:definition xml:lang="de">Inhaltliches Merkmal, das aus einer Primärerhebung oder aus einer Sekundärdatenquelle stammt.</skos:definition>
+    <skos:definition xml:lang="en">Substantive variable taken from a primary survey or a secondary data source.</skos:definition>
+    <skos:note xml:lang="de">StatDCAT-AP: s1n:measure</skos:note>
+    <skos:note xml:lang="en">StatDCAT-AP: s1n:measure</skos:note>
   </skos:Concept>
 </rdf:RDF>
